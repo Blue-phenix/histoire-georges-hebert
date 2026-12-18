@@ -1,0 +1,727 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Histoire de Georges Hébert</title>
+<meta name="description" content="La vie de Georges Hébert (1875-1957), auteur de la méthode naturelle, étape par étape : faits sourcés, photos d'archives, idées reçues et quiz.">
+<meta property="og:title" content="Histoire de Georges Hébert">
+<meta property="og:description" content="Suivez sa vie étape par étape, avec les documents et les doutes, puis testez vos connaissances.">
+<meta property="og:image" content="https://blue-phenix.github.io/histoire-georges-hebert/img/ar06_pupilles.jpg">
+<meta property="og:type" content="website">
+<meta name="claude:search" content="Histoire détaillée de Georges Hébert (1875-1957), auteur de la méthode naturelle, pour le grand public : frise de sa vie étape par étape, niveau de fiabilité et source de chaque fait, citations, photos d'archives, quiz à chaque étape, grand quiz final, idées reçues, lexique, questions ouvertes. La série Le Carnet de Marthe du CFEN y figure en encart. Page bleu nuit à lettrage doré.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0d1626;--bg2:#15223a;--bg3:#0a111e;--ink:#f1ead9;--mute:#b9b3a4;--or:#e2ab5c;--or2:#f3c98a;--ligne:#2a3a58;--sur:#6fc18f;--prob:#e2ab5c;--verif:#e8604c}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Cinzel,Georgia,serif;font-weight:600;line-height:1.08;margin:0;color:var(--or2)}
+h1{font-size:clamp(34px,5.4vw,56px)}
+h2{font-size:clamp(25px,3.4vw,36px)}
+h3{font-size:clamp(19px,2.2vw,23px)}
+p{margin:.5em 0}
+img{max-width:100%;display:block}
+a{color:var(--or2)}
+.band{padding:clamp(28px,4vw,60px) max(5vw,16px,env(safe-area-inset-left,0px))}
+.wrap{max-width:1180px;margin:0 auto}
+.alt{background:var(--bg2)}
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:center;background:linear-gradient(180deg,#0b1322,#15223a)}
+.hero figure{margin:0}
+.hero img{border-radius:6px;box-shadow:0 20px 60px #0008;width:100%;filter:sepia(.25)}
+.hero figcaption{font-size:14px;color:var(--mute);margin-top:8px}
+.lead{font-size:19px;max-width:36em}
+.sous{font-family:Cinzel,serif;color:var(--or);font-size:18px;margin:10px 0 4px}
+.chiffres{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:22px 0 14px}
+.chiffres div{border-top:2px solid var(--or);padding-top:8px}
+.chiffres b{display:block;font-family:Cinzel,serif;font-size:clamp(26px,3.4vw,38px);color:var(--or2);line-height:1.05}
+.chiffres span{font-size:14px;color:var(--mute)}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+.cta a{font-weight:700;text-decoration:none;border-radius:24px;padding:10px 18px;min-height:44px;display:inline-flex;align-items:center}
+.cta a.plein{background:var(--or);color:var(--bg)}
+.cta a.vide{border:1px solid var(--or);color:var(--or2)}
+nav.scroll{display:flex;gap:8px;overflow-x:auto;padding:10px max(5vw,16px);background:var(--bg3);border-block:1px solid var(--ligne)}
+nav.scroll a{flex:none;text-decoration:none;color:var(--ink);font-size:15px;padding:9px 14px;border-radius:22px;border:1px solid var(--ligne);min-height:40px}
+nav.scroll a:hover{border-color:var(--or)}
+@media(min-width:900px){nav.scroll{position:sticky;top:0;z-index:5}}
+.b{display:inline-block;font-size:13px;font-weight:700;border-radius:10px;padding:1px 9px;margin-right:6px;vertical-align:2px;white-space:nowrap;color:#0d1626}
+.b.sur{background:var(--sur)}.b.prob{background:var(--prob)}.b.verif{background:var(--verif)}
+.b.heb{background:transparent;color:var(--or2);border:1px solid var(--or)}
+.legende{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:16px}
+.legende div{background:var(--bg3);border:1px solid var(--ligne);border-radius:8px;padding:12px 14px;font-size:15px}
+.legende div p{margin:.3em 0 0;color:var(--mute)}
+/* progression */
+.progres{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin-top:14px;font-size:15px;color:var(--mute)}
+.progres .jauge{flex:1 1 180px;height:10px;background:var(--bg3);border-radius:6px;overflow:hidden;border:1px solid var(--ligne)}
+.progres .jauge i{display:block;height:100%;background:var(--or);width:0}
+/* frise en un coup d'œil */
+.axe{margin-top:18px}
+.piste{display:grid;grid-template-columns:minmax(0,13em) minmax(0,1fr);gap:10px;align-items:center;margin:6px 0}
+.piste>a{font-size:15px;line-height:1.25;text-decoration:none;color:var(--ink)}
+.piste>a:hover b{text-decoration:underline}
+.piste b{color:var(--or2);font-weight:600}
+.piste small{display:block;color:var(--mute);font-size:13px}
+.piste .ok{color:var(--sur);font-weight:700}
+.rail{position:relative;height:26px;background:var(--bg3);border-radius:4px}
+.rail i{position:absolute;top:3px;bottom:3px;border-radius:3px;background:var(--or)}
+.graduation{display:grid;grid-template-columns:minmax(0,13em) minmax(0,1fr);gap:10px}
+.graduation div{position:relative;height:22px;font-size:13px;color:var(--mute)}
+.graduation em{position:absolute;font-style:normal;transform:translateX(-50%)}
+@media(max-width:600px){.piste,.graduation{grid-template-columns:minmax(0,1fr)}.graduation>span{display:none}}
+/* filtres */
+.filtres{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 6px}
+.filtres button{font:600 15px "Source Sans 3",sans-serif;color:var(--ink);background:var(--bg3);border:1px solid var(--ligne);border-radius:22px;padding:9px 14px;min-height:44px;cursor:pointer}
+.filtres button[aria-pressed=true]{background:var(--or);color:var(--bg);border-color:var(--or)}
+button:focus-visible,summary:focus-visible,a:focus-visible{outline:2px solid var(--or2);outline-offset:2px}
+.compte{font-size:14px;color:var(--mute)}
+/* frise de vie */
+.ere{border-top:1px solid var(--ligne)}
+.ere:nth-of-type(even){background:var(--bg2)}
+.annees{font-family:Cinzel,serif;color:var(--or);font-size:18px}
+.ereintro{max-width:46em;font-size:18px}
+.evs{position:relative;margin-top:18px;padding-left:22px;border-left:2px solid var(--or)}
+.ev{position:relative;margin:0 0 26px}
+.ev::before{content:"";position:absolute;left:-30px;top:8px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:3px solid var(--or)}
+.ev.cache{display:none}
+.evtop{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:baseline}
+.date{font-family:Cinzel,serif;color:var(--or2);font-size:17px;font-weight:700}
+.evgrid{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:clamp(14px,3vw,34px);margin-top:6px}
+.evgrid.sans{grid-template-columns:minmax(0,1fr)}
+.ev h3{margin:4px 0 6px}
+.faits{display:grid;grid-template-columns:minmax(0,7.5em) minmax(0,1fr);gap:4px 12px;font-size:15px;margin:10px 0;padding:10px 12px;background:var(--bg3);border-radius:8px}
+.faits dt{color:var(--or);font-weight:700}
+.faits dd{margin:0}
+blockquote{margin:10px 0;padding:8px 14px;border-left:3px solid var(--or);background:#e2ab5c12;font-style:italic}
+blockquote cite{display:block;font-style:normal;font-size:14px;color:var(--mute);margin-top:4px}
+ul.nu{list-style:none;padding:0;margin:8px 0}
+ul.nu li{margin:5px 0;font-size:15.5px}
+.src{font-size:14px;color:var(--mute);margin-top:8px}
+.src b{color:var(--ink)}
+figure.ph{margin:0}
+figure.ph img{border-radius:5px;box-shadow:0 10px 30px #0007;max-height:440px;width:auto;margin-inline:auto}
+figure.ph figcaption{font-size:13.5px;color:var(--mute);margin-top:6px}
+.video{display:inline-block;margin-top:6px;font-size:14px;color:var(--mute);text-decoration:none;border-bottom:1px dotted var(--mute)}
+.video:hover{color:var(--or2)}
+.creuser{margin-top:10px;font-size:15px;padding:8px 12px;border-radius:8px;border:1px dashed var(--or);color:var(--ink)}
+.creuser b{color:var(--or2)}
+/* quiz */
+.quiz{margin-top:8px;background:var(--bg3);border:1px solid var(--or);border-radius:12px;padding:clamp(14px,2.4vw,24px)}
+.qhead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:6px 16px;margin-bottom:6px}
+.qhead p{margin:0;color:var(--mute);font-size:15px}
+.score{font-weight:700;color:var(--or2)}
+.q{border-top:1px solid var(--ligne);padding:12px 0 4px}
+.qt{margin:0 0 8px;font-size:17px}
+.qt b{color:var(--or)}
+.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:8px}
+.opts button{font:16px/1.3 "Source Sans 3",sans-serif;text-align:left;color:var(--ink);background:var(--bg2);border:1px solid var(--ligne);border-radius:10px;padding:10px 12px;min-height:48px;cursor:pointer}
+.opts button:hover:not(:disabled){border-color:var(--or)}
+.opts button:disabled{cursor:default;opacity:.65}
+.opts button.ok{border:2px solid var(--sur);opacity:1;background:#6fc18f22}
+.opts button.ko{border:2px solid var(--verif);opacity:1;background:#e8604c22}
+.opts button.ok::before{content:"✓ ";color:var(--sur);font-weight:700}
+.opts button.ko::before{content:"✗ ";color:var(--verif);font-weight:700}
+.expl{font-size:15.5px;margin:8px 0 4px}
+.expl:empty{display:none}
+.q.bon .expl b{color:var(--sur)}.q.faux .expl b{color:var(--verif)}
+.qfin:empty{display:none}
+.qfin{margin-top:12px;padding:12px 14px;border-radius:10px;background:var(--bg2);display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center}
+.qfin p{margin:0}
+.qfin .rang{font-family:Cinzel,serif;color:var(--or2);font-size:20px}
+.btn{font:700 15px "Source Sans 3",sans-serif;color:var(--bg);background:var(--or);border:0;border-radius:22px;padding:10px 18px;min-height:44px;cursor:pointer}
+.btn.vide{background:transparent;color:var(--or2);border:1px solid var(--or)}
+.quiz.final{border-width:2px}
+/* vrai ou faux */
+.mythes .q{border-top:0;background:var(--bg3);border:1px solid var(--ligne);border-radius:12px;padding:14px 16px;margin-top:12px}
+.mythes .opts{grid-template-columns:repeat(2,minmax(0,1fr));max-width:420px}
+.mythes .opts button{text-align:center;font-weight:700}
+.mythes .qt{font-family:Cinzel,serif;color:var(--or2);font-size:clamp(18px,2vw,21px)}
+/* personnes */
+.perso{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin-top:18px}
+.perso article{background:var(--bg3);border:1px solid var(--ligne);border-radius:10px;padding:16px 18px}
+.perso h3{font-size:20px}
+.perso .vie{font-size:14px;color:var(--or);font-weight:700;margin:4px 0 8px}
+.perso p{font-size:15.5px;margin:.3em 0}
+.petits{columns:2 300px;column-gap:28px;margin-top:20px;font-size:15px}
+.petits p{break-inside:avoid;margin:0 0 10px}
+/* lexique */
+.lexique{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px;margin-top:16px}
+.lexique div{background:var(--bg3);border-left:3px solid var(--or);border-radius:0 8px 8px 0;padding:10px 14px}
+.lexique dt{font-family:Cinzel,serif;color:var(--or2);font-size:17px}
+.lexique dd{margin:4px 0 0;font-size:15.5px}
+/* tableaux, sources */
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;vertical-align:top;padding:9px 10px;border-bottom:1px solid var(--ligne)}
+th{color:var(--or);font-weight:700;font-size:14px}
+.sources{display:grid;gap:12px;margin-top:16px}
+.sources article{display:grid;grid-template-columns:minmax(0,5.5em) minmax(0,1fr);gap:12px;background:var(--bg3);border-radius:8px;padding:12px 14px}
+.sources .code{font-family:Cinzel,serif;color:var(--or2);font-weight:700;font-size:18px}
+.sources p{margin:.2em 0;font-size:15px}
+.sources .ou{color:var(--mute);font-size:14px}
+details{background:var(--bg3);border:1px solid var(--ligne);border-radius:8px;padding:10px 14px;margin-top:12px}
+summary{cursor:pointer;font-weight:700;color:var(--or2);min-height:28px}
+ul.nu.cr li{font-size:14.5px}
+/* série */
+.serie{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px;margin-top:16px}
+.serie article{display:grid;grid-template-columns:minmax(0,110px) minmax(0,1fr);gap:14px;background:var(--bg3);border:1px solid var(--ligne);border-radius:10px;padding:12px}
+.serie img{border-radius:6px}
+.serie h3{font-size:18px;margin:2px 0 6px}
+.serie p{font-size:15px;margin:.2em 0}
+.serie .num{font-size:13px;color:var(--or);font-weight:700}
+footer{font-size:14px;color:var(--mute)}
+@media(max-width:760px){.hero,.evgrid{grid-template-columns:minmax(0,1fr)}.chiffres{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.faits{grid-template-columns:minmax(0,1fr)}.faits dd{margin-bottom:6px}}
+@media(max-width:600px){table{font-size:13.5px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--ligne)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--or);font-weight:700}.stack td:empty{display:none}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<header class="band hero">
+  <div>
+    <h1>Georges Hébert</h1>
+    <p class="sous">1875-1957 · l'homme qui voulait « recréer des hommes »</p>
+    <p class="lead">Officier de marine, témoin de la destruction de Saint-Pierre, auteur de la « méthode naturelle », l'homme qui a inspiré le parcours du combattant. Suivez sa vie étape par étape, avec les documents, les citations et les doutes. Puis vérifiez ce que vous avez retenu.</p>
+    <div class="chiffres">
+      <div><b>9 étapes</b><span>de Paris en 1875 au parkour d'aujourd'hui</span></div>
+      <div><b>54 faits</b><span>chacun avec sa source et son degré de certitude</span></div>
+      <div><b>11 quiz</b><span>un par étape, un sur les idées reçues, et un grand quiz</span></div>
+    </div>
+    <div class="cta"><a class="plein" href="#vie">Commencer l'histoire</a><a class="vide" href="#grand-quiz">Tester ses connaissances</a></div>
+    <div class="progres"><span id="progres-txt">Votre progression s'affichera ici.</span><span class="jauge" aria-hidden="true"><i id="progres-jauge"></i></span></div>
+  </div>
+  <figure>
+    <img src="img/ar06_pupilles.jpg" alt="Photo d'archives : de jeunes garçons torse nu alignés sur la piste d'un vélodrome, devant des tribunes" width="1000" height="727">
+    <figcaption>Pupilles de la Marine présentés par Hébert au Vélodrome d'Hiver de Paris, le 15 mars 1913. Photo Agence Rol, BnF-Gallica.</figcaption>
+  </figure>
+</header>
+
+<nav class="scroll" aria-label="Sections">
+  <a href="#lire">Comment lire</a>
+  <a href="#coup-oeil">En un coup d'œil</a>
+  <a href="#vie">La vie, étape par étape</a>
+  <a href="#mythes">Vrai ou faux</a>
+  <a href="#personnes">Les personnes</a>
+  <a href="#grand-quiz">Le grand quiz</a>
+  <a href="#mots">Les mots</a>
+  <a href="#ouvertes">Questions ouvertes</a>
+  <a href="#sources">Sources</a>
+  <a href="#serie">En vidéo</a>
+</nav>
+
+<section class="band" id="lire">
+  <div class="wrap">
+    <h2>Comment lire cette page</h2>
+    <p>Une vie racontée cent ans plus tard mêle des faits prouvés, des faits probables et des légendes. Ici, chaque fait porte une étiquette : elle dit ce qu'on peut affirmer, pas ce qu'on aimerait croire. Les codes entre parenthèses (CV, HD, GHC…) renvoient à la <a href="#sources">liste des sources</a>. À la fin de chaque étape, un petit quiz de trois ou quatre questions vous attend.</p>
+    <div class="legende">
+      <div><span class="b sur">Établi</span><p>Lu dans un document d'époque ou dans un texte d'Hébert, ou confirmé par deux sources indépendantes.</p></div>
+      <div><span class="b prob">Probable</span><p>Donné par une source sérieuse, mais plus tardive (chronologie, encyclopédie), sans contradiction connue.</p></div>
+      <div><span class="b verif">Incertain</span><p>Les sources se contredisent, ou une seule source fragile le dit. Une piste à creuser.</p></div>
+      <div><span class="b heb">Hébert raconte</span><p>Connu seulement par le récit d'Hébert ou de son entourage. C'est sa version des faits.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band alt" id="coup-oeil">
+  <div class="wrap">
+    <h2>Sa vie en un coup d'œil</h2>
+    <p>Neuf étapes, de 1875 à aujourd'hui. Cliquez sur une étape pour y aller. Une coche apparaît quand vous avez fait son quiz.</p>
+    <div class="axe" id="axe"></div>
+  </div>
+</section>
+
+<section id="vie">
+  <div class="band" style="padding-bottom:0">
+    <div class="wrap">
+      <h2>La vie, étape par étape</h2>
+      <p>Les filtres permettent de ne garder que les faits établis, les faits incertains, ou ceux qu'Hébert est seul à raconter.</p>
+      <div class="filtres" role="group" aria-label="Filtrer les faits">
+        <button type="button" data-f="tout" aria-pressed="true">Tout</button>
+        <button type="button" data-f="sur" aria-pressed="false">Établi</button>
+        <button type="button" data-f="prob" aria-pressed="false">Probable</button>
+        <button type="button" data-f="verif" aria-pressed="false">Incertain</button>
+        <button type="button" data-f="heb" aria-pressed="false">Hébert raconte</button>
+      </div>
+      <p class="compte" id="compte" aria-live="polite"></p>
+    </div>
+  </div>
+  <div id="eres"></div>
+</section>
+
+<section class="band alt" id="mythes">
+  <div class="wrap">
+    <h2>Vrai ou faux : six idées reçues</h2>
+    <p>On lit beaucoup de choses sur Hébert. Certaines sont fausses, d'autres à moitié vraies. À vous de trancher, puis lisez l'explication.</p>
+    <div class="mythes" id="mythes-quiz"></div>
+  </div>
+</section>
+
+<section class="band" id="personnes">
+  <div class="wrap">
+    <h2>Les personnes de l'histoire</h2>
+    <div class="perso" id="perso"></div>
+    <h3 style="margin-top:30px">Ils et elles croisent sa route</h3>
+    <div class="petits" id="petits"></div>
+  </div>
+</section>
+
+<section class="band alt" id="grand-quiz">
+  <div class="wrap">
+    <h2>Le grand quiz</h2>
+    <p>Dix questions tirées au hasard dans toute sa vie. À chaque partie, un nouveau tirage. Quel grade obtiendrez-vous : mousse, gabier, fusilier marin ou moniteur de la méthode naturelle ?</p>
+    <div id="final-quiz"></div>
+  </div>
+</section>
+
+<section class="band" id="mots">
+  <div class="wrap">
+    <h2>Les mots pour comprendre</h2>
+    <dl class="lexique" id="lexique"></dl>
+  </div>
+</section>
+
+<section class="band alt" id="ouvertes">
+  <div class="wrap">
+    <h2>Questions encore ouvertes</h2>
+    <p>Ce que les sources ne règlent pas. Si vous aimez enquêter, c'est ici que l'histoire d'Hébert reste à écrire. Pour chaque question : ce que dit chaque source, et ce qu'on peut en dire aujourd'hui.</p>
+    <div class="scroll"><table class="stack" id="touvertes"><thead><tr><th>Question</th><th>Ce que disent les sources</th><th>Ce qu'on peut en dire</th></tr></thead><tbody></tbody></table></div>
+  </div>
+</section>
+
+<section class="band" id="sources">
+  <div class="wrap">
+    <h2>Les sources, et ce que chacune apporte</h2>
+    <p>Une précaution d'abord : HD, PR et MN viennent d'un même livre, publié par Hébert lui-même. C'est sa version des faits, adversaires compris. Les dates, les chiffres et les règlements y sont solides ; les jugements (« procédés archaïques », « ostracisme ») sont les siens.</p>
+    <div class="sources" id="lsources"></div>
+    <details>
+      <summary>Crédits des images</summary>
+      <ul class="nu cr" id="credits"></ul>
+    </details>
+  </div>
+</section>
+
+<section class="band alt" id="serie">
+  <div class="wrap">
+    <h2>En vidéo : Le Carnet de Marthe</h2>
+    <p>Le CFEN prépare une courte série animée sur la vie d'Hébert. La narratrice est Marthe Oulié, une vraie élève de sa Palestra. La nuit, sur un voilier en mer Égée, elle raconte Hébert à son amie Hermine de Saussure. Les faits viennent des sources de cette page. Le cadre du bateau, les dialogues et les émotions des deux amies sont inventés, et les images sont peintes : ce sont des interprétations, pas des documents.</p>
+    <p>Les vidéos sont une porte d'entrée. L'histoire complète, c'est cette page.</p>
+    <div class="serie" id="lserie"></div>
+  </div>
+</section>
+
+<footer class="band">
+  <div class="wrap">
+    <p>Une page du Centre de formation à l'éducation naturelle (CFEN), décembre 2026, rédigée à partir des sources listées. Les textes de Georges Hébert sont protégés jusqu'à fin 2027 : on en cite de courts extraits, toujours avec leur source. Une erreur, une source à proposer ? Elles sont les bienvenues.</p>
+  </div>
+</footer>
+
+<script>
+{
+const B={sur:'Établi',prob:'Probable',verif:'Incertain'};
+const b=f=>`<span class="b ${f}">${B[f]}</span>`;
+const H=`<span class="b heb">Hébert raconte</span>`;
+const SERIE={1:'Le dernier bateau',2:'Le gymnase sans murs'};
+
+/* ===== La vie ===== */
+const ERES=[
+{id:'jeunesse',de:1875,a:1896,an:'1875-1896',t:'Jeunesse et École navale',intro:`Un garçon de Paris nourri de récits de corsaires entre dans la Marine. Il y trouve des élèves qui « se promenaient de long en large sur le pont ». Cette déception est le point de départ de toute sa vie.`,ev:[
+ {f:'sur',d:'27 avril 1875',t:'Naissance à Paris',txt:`Georges Hébert naît à Paris, dans le 5e arrondissement selon Wikipédia. Sa famille et son enfance sont mal connues : les sources consultées n'en disent presque rien.`,
+  faits:{Lieu:'Paris (5e arrondissement selon WP fr)'},src:'SJV p. 16 ; VE ; WP fr et en',
+  creuser:`Ses parents, son école, son enfance : aucune des sources lues n'en parle. Les registres d'état civil de Paris et les archives de l'École navale sont des pistes.`},
+ {f:'sur',d:'Enfance et lycée',t:'« L\'esprit encore plein des récits… des corsaires »',ep:2,txt:`Hébert dit lui-même ce qui l'a poussé vers la mer : les récits de voyage et un goût précoce pour les sports violents.`,
+  cit:[[`L'esprit encore plein des récits des grands navigateurs, des explorateurs, des corsaires…`,'La Culture virile, avant-propos daté « Lorient, janvier 1913 », p. XI']],src:'CV p. XI'},
+ {f:'sur',d:'1893-1896',t:'L\'École navale et le « préau » du Borda',ep:2,txt:`À 18 ans, il entre à l'École navale, en rade de Brest. On y vit à bord d'un vieux vaisseau-école, le Borda : de 1890 à 1913, c'est l'ancien Intrépide, vaisseau de 90 canons à mâture réduite. Hébert est « désillusionné » : l'enseignement est purement technique, et ses camarades n'aiment pas l'effort. Un seul officier répond à son idéal.`,
+  faits:{Lieu:'Brest, à bord du Borda (ex-Intrépide)',Âge:'18 ans à l\'entrée',Chiffres:'sorti en 1896, 60e sur 72 (WP en)'},
+  cit:[[`ils se promenaient de long en large sur le pont, comme autrefois sous le préau.`,'La Culture virile, p. XIII'],[`Fort, volontaire, énergique, plein d'entrain […]. C'était bien le type de l'officier combattant.`,'La Culture virile, p. XI-XII, sur le seul officier qu\'il admire']],
+  nu:[['sur','Le nom du Borda : Hébert dit seulement « le vieux vaisseau-école », mais tous les vaisseaux-écoles de l\'École s\'appellent Borda.'],['prob','Le rang de sortie, 60e sur 72, ne figure que sur Wikipédia en anglais.']],
+  img:['img/ar01_borda.jpg','Le Borda à quai à Brest, photo de 1911 (Agence Rol). Hébert y était élève en 1893-1896 : la photo est plus tardive.'],src:'CV p. XI-XIII ; SJV p. 16 ; VE ; WP en (rang, Intrépide)'},
+ {f:'prob',d:'1896-1898',t:'Aspirant, puis enseigne de vaisseau',txt:`Aspirant le 5 octobre 1896, au port de Cherbourg. Enseigne de vaisseau de 1re classe le 5 octobre 1898, breveté fusilier. Ce brevet compte : c'est chez les fusiliers marins qu'il fera ses essais.`,
+  faits:{Grades:'aspirant (1896), enseigne de vaisseau (1898), breveté fusilier'},src:'WP fr ; VE (dates non vues sur un état de service)'}
+]},
+{id:'mer',de:1895,a:1903,an:'1895-1903',t:'En mer : les Amériques et les Antilles',intro:`Huit ans de navigation. Hébert regarde les corps : des gabiers dans la mâture, des nageurs, des porteurs, des combattants. Il en tire une thèse, avec les mots et le regard de l'époque coloniale.`,ev:[
+ {f:'sur',heb:1,d:'1895-1898',t:'Les derniers gabiers',ep:2,txt:`Il navigue d'abord sur les derniers navires de guerre qui ont encore une mâture complète et qui manœuvrent à la voile. Là, il voit les gabiers, qu'il tient pour les athlètes les plus complets. La manœuvre « à courir » réunit déjà presque tous les exercices de sa future méthode : grimper, se suspendre, tenir l'équilibre, tirer, porter.`,
+  cit:[[`on courait réellement dans les haubans pour exécuter l'escalade des hunes et barres`,'Historique de 1930, HD p. 176']],
+  nu:[['prob','Navires cités par WP fr : le croiseur Dubourdieu (année non précisée) et le D\'Estrées (1901-1902). Pour 1895-1898, on ne sait pas exactement sur quels navires il servait.']],
+  img:['img/ar02_iphigenie.jpg','Marins alignés sur les vergues de l\'Iphigénie, 1899 (L.-G. Viaux, SHD). Le métier de gabier ; ce n\'est pas le navire d\'Hébert.'],src:'HD p. 176 ; WP fr'},
+ {f:'sur',heb:1,d:'1895-1903',t:'Révolutions, insurrections, guerre',txt:`Hébert est témoin des révolutions de Colombie, du Venezuela, du Brésil et de l'Uruguay, de l'insurrection cubaine et de la guerre hispano-américaine de 1898. Il juge les combattants sur leurs aptitudes physiques : des Indiens « athlètes naturels » ; les macheteros cubains, coupeurs de canne, « athlètes redoutables » ; les cavaliers uruguayens ; les Américains « sportifs ».`,
+  faits:{Lieux:'Colombie, Venezuela, Brésil, Uruguay, Cuba, Antilles, États-Unis'},
+  cit:[[`la guerre n'était pas autre chose qu'un sport`,'La Culture virile, p. XIII-XIV, sur la guerre de 1898 vue par les Américains']],
+  src:'HD p. 176-177 ; SJV p. 16 ; CV p. XIII-XIV'},
+ {f:'sur',d:'1895-1903, puis 1912',t:'Le regard sur les « primitifs »',ep:2,txt:`Il admire des peuples qui nagent, plongent, courent, portent, sans avoir jamais vu un gymnase. Il les appelle « indigènes », « primitifs », « sauvages » : ce sont ses mots, ceux de l'époque coloniale, qu'on ne reprend aujourd'hui qu'entre guillemets. En 1912, il en fait une thèse : l'être humain qui vit dehors se développe par ses gestes utiles. Plus tard, il explique pourquoi il faut quand même une méthode.`,
+  cit:[[`les plus remarquables spécimens humains de force, de beauté et de santé`,'Exposé de 1912, MN ch. I, p. 2. Hébert les situe chez des « peuplades sauvages », avec les mots de l\'époque.'],[`Nous n'avons plus les guides sûrs que sont l'instinct et le besoin.`,'Tome I, chapitre « Genèse de la méthode naturelle » (7e éd., Vuibert, 1974). La phrase d\'avant dit qu\'on ne peut pas progresser « comme eux », « sans ordre ni méthode ».']],
+  nu:[['sur','Cette phrase circule souvent, parfois sans source, et commence alors par « C\'est pourquoi » au lieu de « Mais ». Elle vient du tome I, dont le texte date de 1936 ou d\'une édition plus tardive.']],
+  src:'HD p. 176-177 ; MN ch. I p. 2 ; T1 ; SJV p. 20-21'},
+ {f:'sur',heb:1,d:'Vers 1902',t:'Les charbonnières de la Martinique',ep:2,txt:`À Fort-de-France, des femmes chargent les soutes des paquebots de la Compagnie générale transatlantique, un panier de charbon sur la tête, voyage après voyage, en montant des passerelles. Hébert observe « avec étonnement » ce travail « invraisemblable ». Personne alors ne les appelle des athlètes.`,
+  faits:{Lieu:'Fort-de-France',Chiffres:'environ 40 kg par panier (source secondaire)'},
+  cit:[[`un travail physique invraisemblable comme transporteuses de charbon à bord des navires`,'Historique de 1930, HD p. 177']],
+  nu:[['prob','Les 40 kg viennent du Herstory Project, sans autre recoupement.']],
+  img:['img/ar03_charbonnieres.jpg','« Fort-de-France. Charbonnières de la Compagnie transatlantique », photo de livre, avant 1909 (Manioc 10046). Elles posent sur un tas de charbon.'],src:'HD p. 177 ; CH (Herstory, Manioc)'},
+ {f:'verif',d:'Vers 1901',t:'Les États-Unis',txt:`Un long séjour dans les ports américains lui fait voir des universités, des clubs, et des « boîtes » de culture physique qu'il juge charlatanesques. Une chronologie parle de salles d'« Atilla » à New York en 1901, sans source.`,
+  nu:[['sur','Le séjour, les universités et les « boîtes » : HD p. 177 (récit d\'Hébert).'],['verif','« Atilla », New York, 1901 : VE seulement.']],src:'HD p. 177 ; VE'}
+]},
+{id:'saint-pierre',de:1902,a:1902,an:'1902',t:'Saint-Pierre : la ville rasée',intro:`Le 7 mai 1902, Hébert passe la journée à Saint-Pierre et repart le soir par le dernier bateau. Le 8, à 8 h 02, la montagne Pelée rase la ville. Il y revient l'après-midi même, sur le Rubis. Presque tout ce qui suit vient de son propre témoignage, publié en 1953 : c'est sa version, la seule aussi détaillée.`,ev:[
+ {f:'sur',heb:1,d:'7 mai 1902, matin',t:'Une permission pour aller voir',ep:1,txt:`Hébert est enseigne de vaisseau sur le croiseur Suchet, mouillé à Fort-de-France, à 25 km de Saint-Pierre. On dit que la population veut partir, et que Paris a demandé de garder les électeurs sur place pour le vote du dimanche 11 mai. Il part au matin avec deux camarades de l'artillerie coloniale, tranquilles : leur colonel préside la commission scientifique, qui conclut ce jour-là que rien n'est anormal.`,
+  faits:{Navire:'le croiseur Suchet',Lieux:'Fort-de-France, puis Saint-Pierre par la mer',Personnes:'deux officiers d\'artillerie coloniale (non nommés)'},
+  cit:[[`La montagne Pelée ne présente pas plus de danger pour les habitants de Saint-Pierre que le Vésuve pour les habitants de Naples.`,'Journal Les Colonies, 7 mai 1902, cité par Hébert (GHC p. 3514), qui ajoute : « Mot d\'ordre officiel, sans doute »']],
+  nu:[['sur','Deux jours plus tôt, le 5 mai, une coulée de boue a englouti une grande usine à sucre au nord de la ville, « faisant des victimes » (Hébert).']],
+  img:['img/e1_saintpierre.jpg','Saint-Pierre au crépuscule, la Pelée qui fume. Image peinte pour la série Le Carnet de Marthe : une interprétation, pas un document.'],src:'GHC 148, p. 3513-3514'},
+ {f:'sur',heb:1,d:'7 mai 1902, la journée',t:'Le marché du Fort et la dernière soirée',ep:1,txt:`Une cendre fine tombe et se glisse partout. Hébert quitte ses camarades et va au marché du Fort, où l'on sait tout ce qui se dit ; il comprend le créole. Plus d'un millier de femmes, et presque le silence. Une amie du dernier carnaval refuse de partir. On dit que les animaux ont fui et que le boa du jardin botanique a brisé sa cage. L'après-midi, ses camarades ont tout arrangé pour qu'il reste : le gouverneur Mouttet et sa femme viennent s'installer en ville. Il ne les convainc pas de partir, et rentre seul.`,
+  faits:{Lieux:'marché du Fort, sa halle de fer ; le port',Chiffres:'plus d\'un millier de femmes au marché',Personnes:'l\'amie du carnaval (non nommée), le gouverneur Mouttet'},
+  cit:[[`C'est presque le silence sous l'immense chapiteau de fer.`,'GHC p. 3514'],[`Non, je ne pars pas, parce que je veux mourir avec ma maman.`,'L\'amie, rapportée par Hébert, GHC p. 3514'],[`J'attrape de justesse le dernier bateau de la journée pour Fort-de-France.`,'GHC p. 3514'],[`Il me semble que je fuis, que j'abandonne des gens en danger.`,'GHC p. 3514']],
+  nu:[['sur','Le boa est une rumeur qu\'Hébert rapporte (« on dit »), pas un fait qu\'il a vu.']],
+  img:['img/e1_halle.jpg','La halle de fer du marché du Fort. Image peinte pour la série Le Carnet de Marthe (interprétation).'],src:'GHC 148, p. 3514'},
+ {f:'sur',d:'8 mai 1902, 8 h 02',t:'La nuée ardente',ep:1,txt:`Une nuée ardente, nuage de gaz brûlants, de cendres et de roches, dévale la pente et rase Saint-Pierre en quelques minutes. Environ 28 000 personnes meurent. On ne connaît que deux survivants dans la ville, dont Cyparis, enfermé dans un cachot. Hébert n'est pas là : il est à Fort-de-France, où un nuage de cendres et de pierres plonge la ville dans la pénombre en plein matin.`,
+  faits:{Chiffres:'environ 28 000 morts (les estimations vont de 26 000 à plus de 29 000) ; 2 survivants connus en ville',Heure:'8 h 02, l\'heure de l\'horloge de l\'hôpital militaire, arrêtée'},
+  nu:[['sur','Hébert n\'est pas à Saint-Pierre à 8 h 02 : il en est parti la veille au soir.'],['prob','La température de la nuée : « plusieurs centaines de degrés », selon des estimations variables.'],['verif','Une chronologie affirme qu\'Hébert et ses volontaires sont « les premiers à débarquer » et qu\'il « coordonne le sauvetage ». C\'est faux d\'après son propre récit : le Suchet était passé avant lui.']],
+  img:['img/e1_horloge.jpg','L\'horloge à 8 h 02. Image peinte pour la série Le Carnet de Marthe (interprétation).'],src:'GHC 148'},
+ {f:'sur',heb:1,d:'8 mai 1902, de midi à la nuit',t:'Le Rubis, la ville en feu, le Carbet',ep:1,txt:`À midi, le petit vapeur Rubis rentre au port : il a fait demi-tour en voyant Saint-Pierre de loin. « Saint-Pierre perdu ! Saint-Pierre en feu ! » Le Suchet est déjà parti. Hébert monte sur le Rubis avec le procureur Lubin. Départ à 14 heures. Ils débarquent en youyou ; la fumée les arrête. Place Bertin, une borne-fontaine coule encore. Vers 17 heures, au Carbet, les survivants des environs arrivent par centaines, portés sur des chaises, des berceuses, des hamacs. À 18 heures, la nuit tombe d'un coup et le volcan se rallume. Trois équipes de douaniers, avec leurs pirogues, font passer six à sept cents personnes jusqu'aux bateaux. Au retour, les projecteurs du Suchet éclairent le débarcadère de Fort-de-France.`,
+  faits:{Personnes:'le procureur Lubin, le lieutenant Tissier (ou Tessier), 25 hommes, deux prêtres, l\'équipage du Rubis, les douaniers',Lieux:'Fort-de-France, la rade, le quartier du Mouillage, la place Bertin, le Carbet',Chiffres:'départ 14 h ; un brasier de 3 km sur 1 km ; 600 à 700 personnes évacuées'},
+  cit:[[`nous sommes les seuls êtres vivants sur ces ruines fumantes`,'GHC p. 3515, place Bertin'],[`Ces habiles marins, remarquables d'endurance, parviennent à mener à bien le transport […]`,'GHC p. 3517, sur les douaniers et leurs pirogues']],
+  nu:[['sur','Hébert décrit en détail ce qu\'ils trouvent dans les ruines. Cette page ne reprend pas ces descriptions.'],['sur','Le lieutenant est écrit « Tissier » puis « Tessier » dans le même texte.']],
+  img:['img/e1_rubis_pont.jpg','Le pont du Rubis, arrêté devant les flammes. Image peinte pour la série Le Carnet de Marthe (interprétation).'],src:'GHC 148, p. 3514-3517'},
+ {f:'prob',d:'10 mai 1902',t:'La seconde mission',txt:`Le Suchet, parti chercher des vivres en Guadeloupe, revient le 10 mai. Hébert, avec dix hommes, est envoyé à Saint-Pierre pour évacuer l'or et les valeurs de la banque, puis sauver des survivants en remontant la côte jusqu'au Prêcheur. Le Suchet et le Pouyer-Quertier ramènent environ mille personnes.`,
+  nu:[['prob','Connu par une note de la rédaction de la revue GHC (2002), pas par le témoignage d\'Hébert.']],src:'GHC 148, note de la rédaction, p. 3517'},
+ {f:'sur',d:'1902, écrit en 1913',t:'La leçon : « recréer des hommes »',ep:2,txt:`Ce que Saint-Pierre lui apprend, Hébert l'écrit en 1913 : dans le danger, seuls les forts rendent service. « Recréer des hommes » est sa formule écrite. « Refaire des hommes » serait « sa propre expression » selon son fils. « Être fort pour être utile » est la devise qu'on lui associe partout : elle est imprimée en page de titre du tome I (édition de 1974), mais on ne sait pas depuis quand il l'emploie.`,
+  cit:[[`il n'y a que les forts physiquement et virilement qui rendent de vrais services`,'La Culture virile, p. XIV'],[`Dès lors, ma voie était tracée. […] il fallait recréer des hommes.`,'La Culture virile, p. XV']],
+  nu:[['prob','« Refaire des hommes » : exergue de la revue GHC (2002), d\'après Régis Hébert, son fils.'],['verif','« Être fort pour être utile » : date d\'origine inconnue.']],src:'CV p. XIV-XV ; GHC exergue ; T1 page de titre',
+  creuser:`Le témoignage complet d'Hébert a paru dans le Mercure de France en février 1953, puis dans la revue Généalogie et Histoire de la Caraïbe (n° 148, 2002). Le comparer aux autres récits de rescapés et de marins est une belle enquête.`}
+]},
+{id:'lorient',de:1903,a:1913,an:'1903-1913',t:'Lorient : le gymnase sans murs',intro:`À Lorient, Hébert fait de l'École des fusiliers marins un terrain d'essai. Torse nu, en plein air, en chantant, sans attendre son tour. En dix ans, sa méthode gagne toute la Marine, puis l'opinion.`,ev:[
+ {f:'sur',heb:1,d:'Fin 1903',t:'L\'École de gymnastique de la Marine',ep:2,txt:`Hébert demande à entrer à l'École de gymnastique de la Marine, à Lorient. Il y passe un an et commence à appliquer ses idées. Quelques camarades s'exercent avec lui ; il écrit pour eux « La gymnastique raisonnée », tirée à trente exemplaires sur la presse de l'école. Il a 28 ans.`,
+  faits:{Lieu:'Lorient, École de gymnastique de la Marine',Chiffres:'30 exemplaires ; l\'école forme une cinquantaine de moniteurs par an'},
+  nu:[['prob','WP fr : en 1904, « officier adjoint » à l\'école de gymnastique et d\'escrime.']],src:'HD p. 177-178 ; SJV p. 16 ; WP fr'},
+ {f:'sur',d:'Décembre 1904 - 1er janvier 1905',t:'L\'école fermée, les fusiliers entraînés',ep:2,txt:`Fin 1904, le ministère approuve sa proposition : entraîner tous les matelots de l'École des fusiliers aux seuls exercices utiles, quatre à cinq heures par semaine, en « travail soutenu et continu ». En décembre 1904, l'École de gymnastique est supprimée. Le 1er janvier 1905, Hébert est chargé des exercices physiques à l'École des fusiliers marins. Le commandant de l'école, le capitaine de frégate Goujon, le soutient ; au ministère, un fonctionnaire, M. Petitjean, sera son « ange gardien » pendant près de dix ans.`,
+  faits:{Personnes:'capitaine de frégate Goujon ; M. Petitjean (ministère)',Chiffres:'contingents renouvelés par moitié tous les six mois ; 16 semaines d\'entraînement ; économie de 120 000 francs (Le Matin, 1909)'},
+  cit:[[`un seul élève travaillait sur une barre fixe […] pendant qu'une douzaine d'autres attendaient leur tour`,'Historique de 1930, HD p. 178, sur la gymnastique d\'avant']],
+  nu:[['verif','Date : 1er janvier 1905 (HD) ; « chargé, en 1904, de la réorganisation » (CV) ; 1906 (WP fr).'],['verif','Effectifs : 1 200 hommes (HD), 700 (Le Matin, 1909), 600 à 800 apprentis (MN), environ mille (WP en).'],['sur','« Le déchet du recrutement » : c\'est ainsi qu\'un médecin, le Dr Grangée, désigne en 1913 les jeunes recrues jugées trop faibles (HD p. 134-135).']],
+  img:['img/e2_E2A-25a.jpg','Hébert à Lorient, sous la pluie. Image peinte pour la série Le Carnet de Marthe (interprétation).'],src:'HD p. 178-179 ; CV p. XV ; PR (Le Matin, 21 mai 1909) ; WP fr et en'},
+ {f:'sur',d:'Fin 1905',t:'Torse nu, et en chantant',ep:2,txt:`« La première difficulté à surmonter est relative au dévêtissement. » Fin 1905, la tenue d'exercice devient torse et jambes nus ; le chant et le cri entrent dans le travail. Le terrain se couvre de sautoirs, de pistes, d'appareils de grimper : un « stade d'entraînement complet ». Une première fiche note cinq épreuves : 500 mètres, saut en hauteur, saut en longueur, grimper à la corde lisse, lancer du poids.`,
+  faits:{Chiffres:'fiche de 5 épreuves ; jusqu\'à moins 5 degrés, en janvier 1909'},
+  cit:[[`Quelle que soit la température […], les courses ont toujours lieu le torse nu.`,'Exposé de 1912, MN ch. IX, p. 63']],
+  img:['img/e2_E2B-03a.jpg','La course torse nu sous la pluie. Image peinte pour la série Le Carnet de Marthe (interprétation).'],src:'HD p. 179 ; MN ch. IX p. 63 ; SJV p. 16-17'},
+ {f:'sur',d:'1907',t:'La fiche de douze épreuves, la mer pour nager',txt:`La « fiche-type des douze épreuves » mesure chacun et provoque « l'auto-émulation » : chacun veut battre son propre résultat, pas celui des autres. La natation et le sauvetage deviennent réguliers, jusqu'aux chavirages d'embarcations ; en fin d'été, des compagnies entières nagent, une partie habillés et en armes. Au printemps, des journalistes menés par Th. Vienne, de la revue L'Éducation physique, viennent voir : la campagne de presse durera jusqu'à la guerre. Le 16 mai 1907, Hébert devient lieutenant de vaisseau.`,
+  cit:[[`On remarque la joie et l'entrain des hommes au travail`,'Historique de 1930, HD p. 180']],
+  nu:[['prob','Lieutenant de vaisseau le 16 mai 1907 (WP fr). Premier livre, L\'Éducation physique raisonnée, Vuibert, 1907 (VE).']],src:'HD p. 179-180 ; SJV p. 17 ; PR ; WP fr ; VE'},
+ {f:'sur',d:'Entre 1905 et 1912',t:'L\'écriteau : « Soyons forts ! »',ep:2,txt:`Beaucoup d'officiers refusent de s'entraîner ; Hébert parle d'une « révolte des faibles ». Il fait placarder sur un terrain une devise, qui fut enlevée « par ordre supérieur ». Aussitôt après, il nuance : ce qu'il condamne, ce n'est pas la faiblesse, c'est le refus de s'entraîner. Il relie lui-même cette dureté à ce qu'il a vécu à Saint-Pierre.`,
+  cit:[[`Nous n'avons pas le temps, nous ne sommes pas faits pour cela !`,'La réponse des officiers, citée par Hébert, CV p. XVI'],[`Soyons forts ! Les faibles sont des inutiles ou des lâches !`,'La devise de l\'écriteau, CV p. XVI'],[`Qu'un officier ne soit pas fort de constitution, cela est excusable`,'CV p. XVI. Ce qui « dénote un singulier état d\'esprit », poursuit-il, c\'est de refuser de s\'entraîner.']],
+  nu:[['verif','La date de l\'écriteau n\'est pas donnée.']],src:'CV p. XV-XVI'},
+ {f:'sur',d:'13 mai 1909',t:'Toute la Marine',txt:`Une dépêche ministérielle étend la méthode à toute la Marine, sous la direction du lieutenant de vaisseau Hébert, qui garde son poste à Lorient. En septembre, le ministre, l'amiral Boué de Lapeyrère, visite l'école et la qualifie d'« œuvre utile ». Hébert publie la même année un Guide pratique d'éducation physique.`,
+  faits:{Personnes:'l\'amiral Boué de Lapeyrère, ministre de la Marine'},src:'HD p. 180-181, 188 ; SJV p. 17 ; VE'},
+ {f:'sur',d:'11 novembre 1909',t:'Paris, puis Joinville',txt:`Hébert fait une conférence et une démonstration à Paris avec six athlètes de l'École des fusiliers. Des photos de l'Agence Rol, datées du 11 novembre 1909, montrent les fusiliers de Lorient torse nu dans les jardins de la Grande Roue. Il répète sa démonstration à l'École de Joinville, alors gagnée à la gymnastique suédoise, où l'on fait des mouvements sur place, habillé et coiffé.`,
+  cit:[[`ne peuvent s'empêcher de sourire en voyant les sujets […] chaudement vêtus et la tête coiffée`,'Historique de 1930, HD p. 181 : la version du camp Hébert']],
+  nu:[['sur','La démonstration de Paris est confirmée par les photos Rol.'],['prob','La visite à Joinville et le sourire des marins : HD seul.'],['prob','Un essai au 62e régiment d\'infanterie de Lorient est arrêté par le ministère de la Guerre (selon HD). Le colonel parle de « clowns ».']],src:'HD p. 181-182 ; MN ch. IX p. 64 ; PR (L\'Éclair, 1909) ; photos Rol (Wikimedia Commons)'},
+ {f:'sur',d:'1910 - mars 1913',t:'Le nom, les vagues, les mousses et les pupilles',ep:2,txt:`L'expression « méthode naturelle » est trouvée. Le travail se fait « en vagues », avec deux règles : la liberté d'action de chacun dans le travail collectif, et l'alternance des efforts violents et modérés. La méthode gagne l'École des mousses (1 200 garçons de 14 à 17 ans) et l'École des pupilles (800 enfants de 7 à 14 ans), par les officiers formés à Lorient. Premières grandes démonstrations : Saint-Quentin en 1910, Caen en 1911.`,
+  faits:{Chiffres:'mousses : 1 200 (14-17 ans) ; pupilles : 800 (7-14 ans) selon HD'},
+  cit:[[`assiste à la démonstration triomphale […] et félicite publiquement le lieutenant de vaisseau Hébert`,'Historique de 1930, HD p. 183, à propos du président de la République à Caen']],
+  nu:[['verif','Le nom : 1909 (VE), 1910 (SJV), « 1910 - mars 1913 » (HD).'],['verif','Caen : 1911 (HD, carte postale du 14 juillet 1911) ou 1912 (SJV). La présence et les félicitations du président Fallières ne sont connues que par le récit du camp Hébert.'],['prob','Chevalier de la Légion d\'honneur en 1911 (WP fr). Le Code de la force, 1911 (VE).'],['sur','En 1912, un jeune médecin de l\'école, le « docteur P… », rédige un rapport hostile ; d\'après HD, il hâte au contraire la reconnaissance de la méthode.']],
+  img:['img/ar04_caen.jpg','Souvenir de la 37e fête fédérale de l\'Union des sociétés de gymnastique de France : l\'École des mousses de Brest. Carte postale, vers juillet 1911. Archives de Brest, 3Fi013-002, CC BY-SA 4.0.'],src:'HD p. 182-183, 196-197 ; SJV p. 17 ; VE ; WP fr'},
+ {f:'sur',d:'1912',t:'Le livre de la méthode',txt:`Paraît L'Éducation physique ou l'entraînement complet par la méthode naturelle. Huit groupes d'exercices : marche, course, saut, grimper, lever, lancer, défense, natation (on en comptera dix plus tard, avec la quadrupédie et l'équilibre). La même année, la défaite française aux Jeux de Stockholm pousse le journal L'Opinion à demander : « Faut-il créer un Collège d'athlètes ? »`,
+  faits:{Chiffres:'8 groupes d\'exercices en 1912, 10 dans le tome I'},src:'MN, avis des éditeurs et ch. I p. 2 ; HD p. 183 ; SJV p. 21 ; T1'},
+ {f:'sur',d:'Février 1913',t:'Les pupilles de la Marine',ep:2,txt:`Un médecin, le Dr F. M. Grangée, visite l'École des pupilles, près de Brest, avec Hébert. Il y trouve 500 orphelins de marins de 7 à 16 ans, dont plus de 450 petits Bretons, arrivés dans la misère. En plein mois de février, ils sont pieds nus, torse nu, et en bonne santé. Il le raconte dans Le Journal du 9 mars 1913.`,
+  faits:{Chiffres:'500 pupilles ; 3 alités, 5 à l\'infirmerie'},
+  cit:[[`Sur 500 pupilles, j'en ai trouvé trois alités pour des bobos insignifiants`,'Dr Grangée, Le Journal, 9 mars 1913, dans HD p. 135-136']],
+  nu:[['sur','Ce n\'étaient pas des enfants malades soignés par la méthode : cette expérience-là, avec le Dr Carton, date de 1916-1917.'],['verif','Effectifs : 500 (Grangée), 650 (note de 1912), 800 (HD). Aucune mesure chiffrée de leurs progrès n\'est connue.']],src:'HD p. 135-136, 182, 230'},
+ {f:'sur',d:'15-19 mars 1913',t:'Le congrès du Vélodrome d\'Hiver',ep:2,txt:`Au Congrès international d'éducation physique de Paris, Hébert présente 350 élèves de la Marine : 100 pupilles de 9 à 14 ans, 150 mousses de 14 à 17 ans, 100 fusiliers marins de 17 à 21 ans. Il est le seul à montrer des groupes pris dans la masse, et non des athlètes choisis. Le congrès consacre la méthode.`,
+  faits:{Lieu:'Vélodrome d\'Hiver, Paris',Chiffres:'350 élèves : 100 pupilles, 150 mousses, 100 fusiliers',Personnes:'Delcassé, ministre de la Marine ; le professeur Lucas-Championnière'},
+  cit:[[`La Faculté n'en revenait pas de voir que de jeunes pupilles bretons […] étaient sauvés`,'Le Cri de Paris, 23 mars 1913, dans HD p. 116-117'],[`la méthode qui a été la reine de ces démonstrations […] a été la méthode du lieutenant de vaisseau Hébert`,'Pr. Lucas-Championnière, cité par HD p. 184']],
+  nu:[['verif','Le mot « hébertisme » apparaîtrait à cette époque, forgé par un journaliste. Ni l\'auteur ni l\'article ne sont retrouvés.']],
+  src:'HD p. 183-184 ; SJV p. 17 ; photos Rol (Wikimedia Commons) ; VE',
+  creuser:`Qui a écrit « hébertisme » le premier ? La presse sportive de 1913, numérisée sur Gallica (BnF), est la meilleure piste. Un nom circule, Georges Rozet, sans article retrouvé.`}
+]},
+{id:'reims',de:1913,a:1914,an:'1913-1914',t:'Reims : le Collège d\'athlètes',intro:`Hébert quitte la Marine pour diriger un établissement unique, offert par le marquis de Polignac. Seize mois d'essais dans tous les milieux, jusqu'à la mobilisation.`,ev:[
+ {f:'sur',d:'31 mars - avril 1913',t:'Directeur du Collège d\'athlètes',txt:`Le lieutenant de vaisseau Hébert quitte son service dans la Marine le 31 mars 1913 pour prendre la direction technique du Collège d'athlètes de Reims. Le marquis Melchior de Polignac le fait construire sur cinq hectares de son domaine, le parc Pommery. Le but : former des professeurs et appliquer la méthode partout, des écoles de Reims aux hospices d'enfants.`,
+  faits:{Personnes:'le marquis Melchior de Polignac',Lieu:'Reims, parc Pommery',Chiffres:'5 hectares'},
+  nu:[['prob','« Détaché de la Marine le 1er avril » (VE). WP fr donne 1919 : c\'est une erreur.']],src:'HD p. 185 ; SJV p. 17-18 ; VE ; WP en'},
+ {f:'sur',d:'Juin - décembre 1913',t:'Les femmes, les médecins, le président',txt:`En juin 1913 naît une annexe féminine pour former des monitrices. Le président de la République vient en octobre, le ministre de la Guerre en décembre. Le Journal lance, en juin et juillet, le concours de « l'athlète complet », qui réunit des milliers de candidats. Le maire de Reims, médecin, refuse une méthode « qui rabaisse l'homme au rang de la bête » : la quadrupédie, marcher à quatre pattes, choque.`,
+  faits:{Personnes:'Yvonne Moreau, monitrice en chef ; Georges Prade (Le Journal) ; le Dr Henrot, maire',Chiffres:'300 membres du corps médical le 13 octobre 1913 (légende d\'une photo du livre d\'Hébert)'},
+  nu:[['prob','Yvonne Moreau à la tête de l\'annexe féminine : VE et recherches du CFEN ; HD ne la nomme pas ici.'],['verif','Médecins : 300 le 13 octobre (planche 13 du livre d\'Hébert) ou 250 en décembre (VE).']],src:'HD p. 185-186, 195, planche 13 ; SJV p. 18 ; VE'},
+ {f:'sur',d:'Avril - août 1914',t:'Demenÿ arrive, la guerre ferme tout',txt:`En avril 1914, le physiologiste Georges Demenÿ, écarté de Joinville, rejoint le Collège avec le Dr Gillet. Une tournée de conférences commence à Orléans le 25 juillet. Le 2 août 1914, le Collège ferme : tout son personnel est mobilisé. Il sera détruit par les bombardements.`,
+  faits:{Personnes:'Georges Demenÿ ; le Dr Gillet, tué au début de la guerre'},src:'HD p. 186-187, 189 ; SJV p. 18'}
+]},
+{id:'guerre',de:1914,a:1918,an:'1914-1918',t:'La guerre et le bras gauche',intro:`À la tête d'une compagnie de fusiliers marins, Hébert est grièvement blessé en Belgique. Il ne pourra plus montrer les gestes lui-même. Il entraîne pourtant les soldats jusqu'en 1918.`,ev:[
+ {f:'sur',d:'19 octobre 1914',t:'Blessé à Beerst, près de Dixmude',txt:`Après les combats de Melle, Hébert est blessé à la tête de sa compagnie de fusiliers marins, au combat de Beerst. Il reste dix mois à l'hôpital et sera réformé avec une invalidité de 65 %. Selon une source citée par Wikipédia, une balle lui traverse l'avant-bras gauche, puis un choc l'atteint à la poitrine. Son bras gauche reste invalide.`,
+  faits:{Lieu:'Beerst, près de Dixmude (Belgique)',Chiffres:'10 mois d\'hôpital ; invalidité de 65 %'},
+  cit:[[`Blessé grièvement à Beerst en maintenant avec courage sa compagnie sous un feu violent.`,'Citation à l\'ordre de la Brigade des marins, 10 septembre 1915, dans HD p. 187']],
+  nu:[['prob','Le détail de la blessure (avant-bras, poitrine) : WP fr, d\'après l\'écrivain Jean Mabire. WP en dit « novembre 1914 » : c\'est une erreur.']],src:'HD p. 187 ; SJV p. 18 ; VE ; WP fr'},
+ {f:'sur',d:'Octobre 1916 - 1918',t:'Entraîner les combattants',txt:`Incomplètement remis, il entraîne d'abord des hommes du Génie qui manœuvrent des boucliers roulants. Le général Gouraud l'appelle ensuite à la IVe Armée pour la première école de grenadiers, puis pour toutes les spécialités. Il enseigne les exercices de dissimulation : se plaquer au sol, ramper. Joinville demande son renvoi ; Gouraud le défend. En décembre 1917, le ministère reconnaît que le nouveau guide de Joinville est « profondément inspiré » de sa méthode. En 1919, un bulletin du Grand Quartier général écrit que « la méthode Hébert a été adoptée par l'Armée française ».`,
+  faits:{Personnes:'le général Gouraud',Chiffres:'manuel imprimé à la IVe Armée le 15 février 1918'},
+  cit:[[`Il y a certainement un intérêt majeur à laisser le lieutenant de vaisseau Hébert poursuivre son œuvre`,'Le général Gouraud, lettre d\'octobre 1918, citée par HD p. 187-188']],src:'HD p. 187-189 ; SJV p. 18'},
+ {f:'prob',d:'1916',t:'Le parcours d\'obstacles',txt:`Une chronologie date de 1916 la « formalisation du parcours d'obstacles, ancêtre du parcours du combattant ». Wikipédia en français dit qu'il crée un parcours d'obstacles pour les troupes d'assaut ; Wikipédia en anglais en fait un des premiers promoteurs du « parcours ». Mais ni l'historique de 1930 ni le livre belge de 1945 n'emploient l'expression. D'où la formule prudente : Hébert est l'homme qui a inspiré le parcours du combattant.`,
+  nu:[['verif','Aucune source d\'époque consultée ne lui attribue le parcours d\'obstacles.']],
+  img:['img/e2_E2A-01a.jpg','Silhouettes de 1916 franchissant une palissade. Image peinte pour la série Le Carnet de Marthe (interprétation).'],src:'VE ; WP fr et en',
+  creuser:`Le manuel imprimé à la IVe Armée en février 1918 et les règlements d'éducation physique de l'armée après 1919 diraient peut-être d'où vient vraiment le parcours du combattant.`},
+ {f:'sur',d:'1916-1917',t:'Les enfants de Brévannes',txt:`Pendant la guerre, le Dr Paul Carton, médecin naturiste, applique la méthode à des enfants fragiles, menacés par la tuberculose, à l'hospice de Brévannes. L'expérience montre qu'elle n'est pas seulement militaire.`,
+  faits:{Personnes:'le Dr Paul Carton (1875-1947)'},src:'HD p. 189, 258, 278 ; VE'}
+]},
+{id:'palestra',de:1919,a:1939,an:'1919-1939',t:'La Palestra, le sport, la doctrine',intro:`Après la guerre, plus de Collège, plus de Reims. Hébert se tourne vers les femmes et les enfants, puis part en guerre contre le sport-spectacle. Sa méthode gagne les scouts, le théâtre, l'école, et quelque 250 centres en France et à l'étranger.`,ev:[
+ {f:'sur',d:'1915 - 1919',t:'La Palestra de Deauville',txt:`Dès 1915, convalescent, Hébert fait travailler une demi-douzaine d'anciennes monitrices de Reims réfugiées à Paris. Démobilisé, il fonde avec elles le « Collège gymnique féminin et enfantin », qu'il appelle « La Palestra ». Il lui faudra cinq ans pour le mettre au point. S'y ajoutent les « palestres », camps d'entraînement pour jeunes filles qui deviennent de petites écoles : éducation physique, morale, travaux manuels.`,
+  faits:{Lieu:'Deauville (Calvados)',Chiffres:'environ 2 000 jeunes filles y seraient passées'},
+  nu:[['verif','Fondation : 1918 (VE, WP en) ou 1919 (« une fois démobilisé », HD).'],['prob','Le chiffre de 2 000 élèves, les tuniques à l\'antique, la course en forêt du matin : recherches du CFEN, sources à préciser.']],src:'HD p. 190 et planche de 1920 ; SJV p. 18 ; VE ; WP en ; CFEN'},
+ {f:'verif',d:'1921, 1923 ou 1924',t:'Yvonne Moreau devient sa femme',txt:`Yvonne Moreau, monitrice en chef à Reims dès 1913 puis à la Palestra, épouse Hébert. Depuis sa blessure, il écrit mal : c'est elle qui tape ses manuscrits. Ils ont deux enfants, Jeanne et Régis (WP en). Elle meurt en 1975.`,
+  nu:[['verif','Date du mariage : 1921 (VE), 1923 ou 1924 selon d\'autres sources, 1924 (WP en).'],['prob','Son rôle pour les manuscrits : recherches du CFEN.']],src:'VE ; WP en ; CFEN'},
+ {f:'prob',d:'1919-1922',t:'Stagnation, puis reprise du combat',txt:`Après la guerre, le sport passe au premier plan, et la méthode stagne. Hébert lance une campagne « contre le sport mal compris » et fait renaître sa revue, L'Éducation physique, qui avait cessé de paraître pendant la guerre. Il la dirigera jusqu'à sa mort. En 1919 paraît L'Éducation physique féminine. Muscle et beauté plastique.`,
+  nu:[['sur','La reprise de la revue : HD p. 191 et SJV p. 18.'],['prob','Muscle et beauté plastique (1919) : VE.']],src:'HD p. 190-191 ; SJV p. 18 ; VE'},
+ {f:'prob',d:'1920-1924',t:'Les comédiens de Copeau',txt:`L'homme de théâtre Jacques Copeau fait travailler la méthode naturelle aux comédiens de son école du Vieux-Colombier. C'est une des premières rencontres de la méthode avec une école d'art.`,src:'VE ; CFEN'},
+ {f:'verif',d:'Début des années 1920 - 1925',t:'Marthe et Hermine, palestriennes en mer',txt:`Marthe Oulié et Hermine de Saussure sont élèves de la Palestra au début des années 1920. Elles mettent ensuite la méthode à l'épreuve en mer : 1 700 milles sans moteur en mer Égée, à bord d'un petit voilier, avec d'autres jeunes femmes. Au retour, elles en font une conférence au siège de la Palestra, publiée dans la revue d'Hébert le 15 mars 1925. Leur livre, La Croisière de Perlette, paraît chez Hachette.`,
+  faits:{Personnes:'Marthe Oulié, Hermine de Saussure, Ella Maillart, Mariel Jean-Brunhes, Yvonne de Saussure',Chiffres:'1 700 milles marins (plus de 3 000 km)'},
+  nu:[['sur','Leur passage à la Palestra et la conférence de 1925 : recherches du CFEN.'],['verif','Année de la croisière : 1925 selon Wikipédia, mais une conférence publiée le 15 mars 1925 suppose une croisière plus tôt, sans doute en 1924. Nom du bateau : « Bonita » dans le texte de Wikipédia, « Perlette » dans le titre du livre. Date du livre : 1926 ou 1927.']],
+  img:['img/e2_E2A-13a.jpg','Marthe et Hermine sur leur voilier, la nuit. Image peinte pour la série Le Carnet de Marthe (interprétation).'],src:'CFEN ; WP fr (Marthe Oulié, Hermine de Saussure)',
+  creuser:`Leur livre, La Croisière de Perlette, et la revue L'Éducation physique de mars 1925 trancheraient l'année et le nom du bateau.`},
+ {f:'sur',d:'1925',t:'Le Sport contre l\'éducation physique',txt:`Après les Jeux de Paris de 1924, Hébert publie chez Vuibert un livre au titre de combat. Il y attaque la compétition à outrance et le spectacle, mais prévient dès l'avant-propos qu'il ne vise pas le sport lui-même. Les chronologies y voient la rupture avec Pierre de Coubertin.`,
+  cit:[[`cette étude n'est pas un réquisitoire contre le sport pur`,'Le Sport contre l\'éducation physique, avant-propos (Vuibert, 1925)'],[`elle devient malfaisante pour la jeunesse`,'Même livre, « Les dangers moraux du sport », à propos de l\'émulation entretenue « à jet continu » par la presse sportive']],
+  nu:[['prob','La rupture avec Coubertin : VE et WP en ; WP fr n\'en parle pas.']],src:'SPORT ; VE ; WP en'},
+ {f:'verif',d:'1925, 1929 ou 1930',t:'La palestra nautique de l\'Alcyon',txt:`Une palestra nautique, à bord du trois-mâts Alcyon, offre aux jeunes filles une école de voile.`,
+  nu:[['verif','1925 (recherches du CFEN), 1929 (VE, WP en), 1930 (WP fr). Le lien avec la croisière de Marthe et Hermine est possible, mais pas prouvé.']],src:'CFEN ; VE ; WP fr et en'},
+ {f:'prob',d:'1930',t:'Deux cent cinquante centres',txt:`En janvier 1930, la revue L'Éducation physique publie l'historique de la méthode. On compte alors environ 250 centres hébertistes libres, moitié en France, moitié à l'étranger (Belgique, Suisse, Portugal, Argentine, Brésil, Cuba…). Les fédérations de scoutisme mettent « l'hébertisme » à leur programme.`,
+  faits:{Chiffres:'environ 250 centres'},src:'HD p. 175 ; SJV p. 18 ; VE ; CFEN'},
+ {f:'sur',d:'1936',t:'Le tome I : la doctrine',txt:`L'Éducation physique, virile et morale par la méthode naturelle, tome I, expose la doctrine définitive. Dix groupes d'exercices : marche, course, saut, quadrupédie, grimper, équilibrisme, lancer, lever, défense, natation. Le but final est moral : « l'altruisme ».`,
+  cit:[[`la codification, l'adaptation et la gradation des procédés et moyens employés par les êtres vivants`,'Tome I, définition de la méthode naturelle (7e éd.)']],
+  nu:[['prob','La date de 1936 vient de VE ; l\'exemplaire consulté est la 7e édition (Vuibert, 1974).']],src:'T1 ; SJV p. 21 ; VE'},
+ {f:'prob',d:'30 mai 1938',t:'L\'école primaire',txt:`Des instructions pour l'école primaire écartent le sport de compétition et font de la méthode naturelle et des jeux la base de l'éducation physique, avec une demi-journée de plein air.`,src:'VE ; CFEN'}
+]},
+{id:'vichy',de:1939,a:1957,an:'1939-1957',t:'Vichy, la dernière œuvre, la mort',intro:`Le régime de Vichy reprend sa méthode sans lui ; il refuse de le servir. Sa Palestra est détruite. Hébert écrit pourtant jusqu'au bout, malgré une attaque en 1953.`,ev:[
+ {f:'prob',d:'1940-1944',t:'« Doctrine nationale », sans son accord',txt:`Le régime de Vichy, avec le commissariat de Jean Borotra, fait de la méthode la base d'une « doctrine nationale » d'éducation physique, sous une forme militarisée. Les instructions du 1er juin 1941 écrivent : « la méthode naturelle en est la base ». Hébert refuse d'entrer à son service. Sa Palestra de Deauville est détruite ; ses bureaux et son domicile sont perquisitionnés par la Gestapo.`,
+  nu:[['prob','Le refus d\'Hébert : VE et WP fr.'],['prob','La Palestra détruite, par un bombardement selon WP en.'],['verif','La perquisition de la Gestapo : VE seulement.']],src:'VE ; WP fr et en'},
+ {f:'sur',d:'14 juillet 1941',t:'Mort de Marthe Oulié',txt:`Marthe Oulié, l'ancienne palestrienne devenue archéologue et écrivaine voyageuse, meurt au sanatorium de Vence, à 39 ans.`,src:'WP fr (Marthe Oulié)'},
+ {f:'sur',d:'1940-1945',t:'L\'hébertisme dans les camps de prisonniers',txt:`Officier belge prisonnier, Marcel Beugnier réunit dès août 1940 des camarades pour l'éducation physique. Il dirigera en captivité plus de 1 200 séances. De là naît le livre Santé, joie de vivre (Bruxelles, Labor, préface d'avril 1945), une des sources de cette page.`,
+  faits:{Personnes:'Marcel Beugnier, Victor Cotton, Georges Wart'},src:'SJV p. 18-19 et préface ; VE'},
+ {f:'prob',d:'1942-1955',t:'La suite des tomes',txt:`Tome II (marche, course, saut) en 1942 ; tome III (quadrupédie, grimper, équilibrisme) en 1942-1946 ; tome IV (lever, lancer, défense) de 1947 à 1955. En 1947 paraît l'historique documentaire de la méthode. Le tome V, Natation, est achevé à sa mort.`,src:'VE ; exemplaires numérisés des tomes II, IV et V'},
+ {f:'sur',d:'Février 1953',t:'Le témoignage de Saint-Pierre',ep:1,txt:`Pour le cinquantenaire de la catastrophe, Hébert publie son récit de mai 1902 dans le Mercure de France (février 1953) et dans sa revue, L'Éducation physique. Cinquante ans après, c'est la source principale de l'étape « Saint-Pierre » de cette page.`,src:'GHC 148, références'},
+ {f:'prob',d:'1953',t:'L\'attaque',txt:`Victime d'une attaque (un accident vasculaire cérébral, selon WP en), Hébert réapprend à marcher, à parler et à écrire. L'homme qui apprenait aux autres à bouger doit tout réapprendre.`,src:'VE ; WP en'},
+ {f:'prob',d:'1955',t:'Le cinquantenaire de la méthode',txt:`Pour les cinquante ans de la méthode et ses 80 ans, une fête est donnée à Paris, aux arènes de Lutèce selon WP fr. Il est fait commandeur de la Légion d'honneur.`,src:'WP fr et en ; VE'},
+ {f:'sur',d:'2 août 1957',t:'Mort à Tourgéville',txt:`Georges Hébert meurt à Tourgéville (Calvados), près de Deauville, à 82 ans. Sa revue lui consacre un numéro d'hommage.`,src:'WP fr et en ; VE'}
+]},
+{id:'apres',de:1957,a:1960,an:'Après 1957',t:'Ce qui reste',intro:`La méthode recule à l'école et dans l'armée, puis revient par des chemins inattendus : les sports urbains, les entraînements de plein air, l'armée.`,ev:[
+ {f:'prob',d:'1975 - 2017',t:'La famille',txt:`Yvonne Hébert meurt en 1975. Leur fils Régis, qui a transmis le témoignage de Saint-Pierre à la revue GHC en 2002, meurt en 2017.`,src:'VE ; WP en ; GHC 148'},
+ {f:'prob',d:'Années 1990 - 2000',t:'Parkour, MovNat, armée',txt:`David Belle fait connaître Hébert comme une source du parkour ; Sébastien Foucan s'en inspire pour le freerunning ; Erwan Le Corre fonde MovNat sur ses principes. L'armée française revient à la méthode pour former ses moniteurs.`,
+  nu:[['prob','Peu avant sa mort, Hébert aurait dit que la méthode naturelle n\'est pas « l\'hébertisme » (WP en, entretien non consulté).']],src:'VE ; WP en'},
+ {f:'sur',d:'2021',t:'Le CFEN',txt:`Création du Centre de formation à l'éducation naturelle, qui forme aujourd'hui à la méthode et publie cette page.`,src:'VE'}
+]}
+];
+
+/* ===== Quiz par étape (r = indice de la bonne réponse) ===== */
+const QE={
+jeunesse:[
+ {q:`Qu'est-ce qui a donné au jeune Hébert l'envie de partir en mer ?`,o:[`Les Jeux olympiques de 1896`,`Les récits de navigateurs, d'explorateurs et de corsaires`,`Un voyage en Martinique avec ses parents`],r:1,e:`Il le dit lui-même en 1913 : il avait « l'esprit encore plein des récits » des grands navigateurs et des corsaires.`},
+ {q:`Comment s'appelle le vaisseau-école où vivent les élèves de l'École navale ?`,o:[`Le Suchet`,`Le Rubis`,`Le Borda`],r:2,e:`Tous les vaisseaux-écoles de l'École navale s'appellent Borda. Le Suchet et le Rubis viendront en 1902.`},
+ {q:`Que reproche Hébert à ses camarades de l'École navale ?`,o:[`Ils n'aiment pas l'effort : ils se promènent sur le pont « comme sous le préau »`,`Ils passent trop de temps à nager`,`Ils font trop de gymnastique suédoise`],r:0,e:`Il se dit « désillusionné » : l'enseignement est purement technique, et ses camarades se contentent de se promener.`}],
+mer:[
+ {q:`Qui sont les gabiers qu'admire Hébert ?`,o:[`Les cuisiniers du bord`,`Les marins qui grimpent dans la mâture pour manœuvrer les voiles`,`Les officiers de tir`],r:1,e:`Grimper, se suspendre, tenir l'équilibre, tirer : la manœuvre « à courir » réunit presque toute sa future méthode.`},
+ {q:`Que font les charbonnières de Fort-de-France ?`,o:[`Elles chargent le charbon dans les soutes des paquebots, un panier sur la tête`,`Elles vendent du charbon de bois au marché`,`Elles travaillent dans une mine`],r:0,e:`Environ 40 kg par panier selon une source récente, voyage après voyage. Hébert parle d'un travail « invraisemblable ».`},
+ {q:`Hébert admire les peuples qui vivent dehors. Pourquoi faut-il quand même, selon lui, une méthode ?`,o:[`Parce que la Marine l'exige`,`Parce que le sport est interdit en France`,`Parce que « nous n'avons plus les guides sûrs que sont l'instinct et le besoin »`],r:2,e:`On ne peut plus progresser « sans ordre ni méthode », écrit-il dans le tome I.`}],
+'saint-pierre':[
+ {q:`Où est Hébert le 8 mai 1902 à 8 h 02, quand la nuée ardente rase Saint-Pierre ?`,o:[`Sur la place Bertin`,`À Fort-de-France : il a quitté Saint-Pierre la veille au soir`,`Au sommet de la montagne Pelée`],r:1,e:`Il a pris « de justesse le dernier bateau de la journée » le 7 mai. Il revient à Saint-Pierre l'après-midi du 8.`},
+ {q:`Sur quel bateau revient-il à Saint-Pierre le jour même ?`,o:[`Le Rubis`,`Le Borda`,`L'Alcyon`],r:0,e:`Le petit vapeur Rubis part de Fort-de-France à 14 heures, avec Hébert et le procureur Lubin.`},
+ {q:`Combien de personnes environ les pirogues des douaniers font-elles passer aux bateaux, le soir au Carbet ?`,o:[`Une cinquantaine`,`Six à sept cents`,`Dix mille`],r:1,e:`Trois équipes de douaniers, « remarquables d'endurance », écrit Hébert.`},
+ {q:`Quelle leçon Hébert tire-t-il de Saint-Pierre ?`,o:[`Qu'il faut construire loin des volcans`,`Que seuls les forts rendent de vrais services : « il fallait recréer des hommes »`,`Qu'il faut quitter la Marine`],r:1,e:`Il l'écrit en 1913 dans La Culture virile : « Dès lors, ma voie était tracée. »`}],
+lorient:[
+ {q:`Quelle est la grande nouveauté de la tenue d'exercice, fin 1905 ?`,o:[`Un uniforme blanc`,`Torse et jambes nus, même en hiver`,`Des chaussures à pointes`],r:1,e:`« Quelle que soit la température », les courses ont lieu torse nu, jusqu'à moins 5 degrés en janvier 1909.`},
+ {q:`Que reproche Hébert à la gymnastique de son époque ?`,o:[`Un seul élève travaille pendant qu'une douzaine attendent leur tour`,`Elle se fait trop dehors`,`Elle fatigue trop les élèves`],r:0,e:`D'où le travail « soutenu et continu », puis le travail « en vagues », où tout le monde bouge en même temps.`},
+ {q:`En quelle année la méthode est-elle étendue à toute la Marine ?`,o:[`1902`,`1925`,`1909`],r:2,e:`Par une dépêche ministérielle du 13 mai 1909.`},
+ {q:`Combien d'élèves de la Marine Hébert présente-t-il au congrès du Vélodrome d'Hiver, en mars 1913 ?`,o:[`35`,`350`,`3 500`],r:1,e:`100 pupilles, 150 mousses et 100 fusiliers marins, pris dans la masse et non choisis parmi les meilleurs.`}],
+reims:[
+ {q:`Qui offre à Hébert le Collège d'athlètes de Reims ?`,o:[`Pierre de Coubertin`,`Le ministre de la Guerre`,`Le marquis Melchior de Polignac`],r:2,e:`Il le fait construire sur cinq hectares de son domaine, le parc Pommery.`},
+ {q:`Quel exercice choque le maire de Reims ?`,o:[`La quadrupédie : se déplacer à quatre pattes`,`La natation`,`La boxe`],r:0,e:`Il refuse une méthode « qui rabaisse l'homme au rang de la bête ».`},
+ {q:`Pourquoi le Collège ferme-t-il le 2 août 1914 ?`,o:[`Faute d'argent`,`Tout son personnel est mobilisé pour la guerre`,`Un incendie`],r:1,e:`Le Collège sera ensuite détruit par les bombardements.`}],
+guerre:[
+ {q:`Où Hébert est-il grièvement blessé, le 19 octobre 1914 ?`,o:[`À Verdun`,`À Reims`,`À Beerst, près de Dixmude, en Belgique`],r:2,e:`Dix mois d'hôpital, une invalidité de 65 %, un bras gauche qui ne lui obéit plus.`},
+ {q:`Le parcours du combattant, Hébert l'a…`,o:[`… inspiré : aucune source d'époque consultée ne lui en attribue l'invention`,`… breveté en 1916`,`… toujours refusé`],r:0,e:`On dit donc « l'homme qui a inspiré le parcours du combattant ».`},
+ {q:`Quel général l'appelle à la IVe Armée et le défend contre Joinville ?`,o:[`Le général Gouraud`,`Le général Foch`,`Le général Joffre`],r:0,e:`Gouraud écrit en 1918 qu'il y a « un intérêt majeur » à le laisser poursuivre son œuvre.`}],
+palestra:[
+ {q:`Qu'est-ce que la Palestra ?`,o:[`Un stade olympique`,`Le collège gymnique féminin et enfantin fondé par Hébert à Deauville`,`Une revue de sport`],r:1,e:`Fondé avec d'anciennes monitrices de Reims, après la guerre.`},
+ {q:`Que dit Hébert dans l'avant-propos du Sport contre l'éducation physique (1925) ?`,o:[`Qu'il faut interdire tout sport`,`Que son livre « n'est pas un réquisitoire contre le sport pur »`,`Que la compétition rend la jeunesse meilleure`],r:1,e:`Il vise la compétition à outrance et le spectacle, pas le sport lui-même.`},
+ {q:`Combien de groupes d'exercices compte le tome I de la méthode ?`,o:[`Trois`,`Vingt-quatre`,`Dix`],r:2,e:`Marche, course, saut, quadrupédie, grimper, équilibrisme, lancer, lever, défense, natation.`},
+ {q:`Combien de milles sans moteur Marthe Oulié et Hermine de Saussure parcourent-elles en mer Égée ?`,o:[`1 700`,`170`,`17 000`],r:0,e:`Plus de 3 000 km à la voile, pour mettre la méthode à l'épreuve en mer.`}],
+vichy:[
+ {q:`Que fait Hébert quand le régime de Vichy fait de sa méthode une « doctrine nationale » ?`,o:[`Il en prend la direction`,`Il refuse d'entrer à son service`,`Il part en Amérique`],r:1,e:`Sa Palestra de Deauville est ensuite détruite.`},
+ {q:`Où naît le livre belge Santé, joie de vivre ?`,o:[`Dans un camp de prisonniers de guerre, autour de l'officier Marcel Beugnier`,`À la Palestra de Deauville`,`À l'École navale`],r:0,e:`Plus de 1 200 séances en captivité, à partir d'août 1940.`},
+ {q:`Que doit faire Hébert après son attaque de 1953 ?`,o:[`Arrêter d'écrire`,`Réapprendre à marcher, à parler et à écrire`,`Quitter la France`],r:1,e:`Il écrit pourtant jusqu'au bout : le tome V est achevé à sa mort, en 1957.`}],
+apres:[
+ {q:`Quelle discipline urbaine voit en Hébert une de ses sources ?`,o:[`Le skateboard`,`Le parkour`,`Le breakdance`],r:1,e:`David Belle l'a fait connaître ; Sébastien Foucan s'en est inspiré pour le freerunning.`},
+ {q:`Où et quand Hébert meurt-il ?`,o:[`À Paris, en 1941`,`À Brest, en 1970`,`À Tourgéville, près de Deauville, le 2 août 1957`],r:2,e:`Il avait 82 ans.`}]
+};
+Object.entries(QE).forEach(([k,qs])=>qs.forEach(q=>q.l=k));
+
+/* ===== Vrai ou faux ===== */
+const MY=[
+ {q:`« Hébert a inventé le parcours du combattant. »`,o:['Vrai','Faux'],r:1,e:`Pas si simple : il l'a inspiré. Sa façon d'entraîner les soldats, de 1916 à 1918, en est sans doute une des sources, mais aucune source d'époque consultée ne lui en attribue l'invention.`,l:'guerre'},
+ {q:`« Hébert a vécu l'éruption de Saint-Pierre sur place. »`,o:['Vrai','Faux'],r:1,e:`Il avait quitté la ville la veille au soir par le dernier bateau. Il y est revenu l'après-midi même, sur le Rubis, pour porter secours.`,l:'saint-pierre'},
+ {q:`« Hébert était contre tout sport. »`,o:['Vrai','Faux'],r:1,e:`Son livre de 1925 « n'est pas un réquisitoire contre le sport pur », écrit-il. Il combat la compétition à outrance et le sport-spectacle.`,l:'palestra'},
+ {q:`« La méthode naturelle n'était faite que pour les soldats. »`,o:['Vrai','Faux'],r:1,e:`Pupilles et mousses de la Marine, monitrices de Reims, jeunes filles de la Palestra, enfants fragiles de Brévannes, comédiens de Copeau, écoliers de 1938 : elle a touché tous les publics.`,l:'palestra'},
+ {q:`« Le mot « hébertisme » a été inventé par Hébert. »`,o:['Vrai','Faux'],r:1,e:`Il viendrait d'un journaliste, vers 1913, mais on n'a pas retrouvé l'article. Hébert lui-même aurait dit, à la fin de sa vie, que sa méthode n'est pas « l'hébertisme ».`,l:'lorient'},
+ {q:`« Hébert a été le premier à débarquer à Saint-Pierre et a dirigé les secours. »`,o:['Vrai','Faux'],r:1,e:`On le lit parfois, mais son propre récit dit autre chose : le Suchet était passé avant le Rubis, et Hébert accompagnait le procureur Lubin.`,l:'saint-pierre'}
+];
+
+/* ===== Frise en un coup d'œil ===== */
+const A0=1875,A1=1960,pc=y=>((y-A0)/(A1-A0)*100).toFixed(2);
+const bar=(de,a)=>`<i style="left:${pc(de)}%;width:${Math.max(1.2,pc(a+1)-pc(de))}%"></i>`;
+const axe=()=>{const st=lire();document.getElementById('axe').innerHTML=ERES.map(e=>{const s=st[e.id];return `<div class="piste"><a href="#${e.id}"><b>${e.t}</b><small>${e.an}${s!=null?` · <span class="ok">✓ quiz ${s}/${QE[e.id].length}</span>`:''}</small></a><div class="rail">${bar(e.de,Math.min(e.a,A1-1))}</div></div>`}).join('')+`<div class="graduation"><span></span><div>${[1875,1900,1925,1950].map(y=>`<em style="left:${pc(y)}%">${y}</em>`).join('')}</div></div>`};
+
+/* ===== Rendu de la vie ===== */
+let k=0;
+const evHTML=(v,ere)=>{const id=`${ere.id}-${++k}`;
+ const faits=v.faits?`<dl class="faits">${Object.entries(v.faits).map(([a,c])=>`<dt>${a}</dt><dd>${c}</dd>`).join('')}</dl>`:'';
+ const cit=(v.cit||[]).map(([q,r])=>`<blockquote>« ${q} »<cite>${r}</cite></blockquote>`).join('');
+ const nu=v.nu?`<ul class="nu">${v.nu.map(([f,t])=>`<li>${b(f)}${t}</li>`).join('')}</ul>`:'';
+ const cr=v.creuser?`<p class="creuser"><b>Pour creuser</b> · ${v.creuser}</p>`:'';
+ const ep=v.ep?`<a class="video" href="#serie">▶ Raconté dans l'épisode ${v.ep} du Carnet de Marthe, « ${SERIE[v.ep]} »</a>`:'';
+ const img=v.img?`<figure class="ph"><img src="${v.img[0]}" alt="${v.img[1].replace(/"/g,'&quot;')}" loading="lazy"><figcaption>${v.img[1]}</figcaption></figure>`:'';
+ return `<article class="ev" id="${id}" data-f="${v.f}" data-heb="${v.heb?1:0}">
+  <div class="evtop"><span class="date">${v.d}</span>${b(v.f)}${v.heb?H:''}</div>
+  <div class="evgrid${img?'':' sans'}"><div><h3>${v.t}</h3><p>${v.txt}</p>${faits}${cit}${nu}${cr}<p class="src"><b>Sources</b> : ${v.src}</p>${ep}</div>${img}</div></article>`};
+document.getElementById('eres').innerHTML=ERES.map(e=>`<div class="ere band" id="${e.id}"><div class="wrap">
+ <p class="annees">${e.an}</p><h2>${e.t}</h2>
+ <p class="ereintro">${e.intro}</p><div class="evs">${e.ev.map(v=>evHTML(v,e)).join('')}</div>
+ <div id="zq-${e.id}"></div></div></div>`).join('');
+
+/* ===== Moteur des quiz ===== */
+const CLE='hebert-quiz-v1';
+function lire(){try{return JSON.parse(localStorage.getItem(CLE))||{}}catch(e){return {}}}
+function noter(id,s){const st=lire();st[id]=Math.max(st[id]??0,s);try{localStorage.setItem(CLE,JSON.stringify(st))}catch(e){}}
+const QZ={};
+const melange=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const GEN={};
+ERES.forEach(e=>GEN[e.id]=()=>({titre:`Quiz : ${e.t}`,sous:`${QE[e.id].length} questions pour vérifier ce que vous avez retenu.`,qs:QE[e.id]}));
+GEN.mythes=()=>({titre:'',sous:'',qs:MY,mythe:1});
+GEN.final=()=>({titre:'10 questions, toute sa vie',sous:'Nouveau tirage à chaque partie.',qs:melange(Object.values(QE).flat()).slice(0,10),final:1});
+const RANGS=[[3,'Mousse','Un bon début : relisez une étape ou deux, et retentez votre chance.'],[6,'Gabier','Vous grimpez bien dans la mâture. Encore un effort.'],[8,'Fusilier marin','Solide ! Il ne vous manque presque rien.'],[10,'Moniteur de la méthode naturelle','Vous pourriez raconter Hébert vous-même.']];
+function monter(id){const box=document.getElementById(id==='mythes'?'mythes-quiz':id==='final'?'final-quiz':'zq-'+id);if(!box)return;const g=GEN[id]();QZ[id]={...g,rep:[]};
+ const qs=g.qs.map((q,i)=>`<div class="q" role="group" aria-labelledby="${id}-q${i}"><p class="qt" id="${id}-q${i}">${g.mythe?'':`<b>${i+1}.</b> `}${q.q}</p><div class="opts">${q.o.map((o,j)=>`<button type="button" data-qz="${id}" data-i="${i}" data-j="${j}">${o}</button>`).join('')}</div><p class="expl" aria-live="polite"></p></div>`).join('');
+ box.innerHTML=g.mythe?`${qs}<div class="qfin" id="fin-${id}"></div>`:`<div class="quiz${g.final?' final':''}"><div class="qhead"><h3>${g.titre}</h3><p><span class="score" id="sc-${id}"></span> ${g.sous}</p></div>${qs}<div class="qfin" id="fin-${id}"></div></div>`}
+function fini(id){const Z=QZ[id],n=Z.qs.length,ok=Z.rep.filter((j,i)=>j===Z.qs[i].r).length,fin=document.getElementById('fin-'+id),sc=document.getElementById('sc-'+id);
+ const fait=Z.rep.filter(x=>x!=null).length;if(sc)sc.textContent=`Score : ${ok} / ${n} ·`;
+ if(fait<n)return;noter(id,ok);
+ const again=`<button type="button" class="btn vide" data-reset="${id}">${Z.final?'Nouveau tirage':'Recommencer'}</button>`;
+ if(Z.final){const r=RANGS.find(x=>ok<=x[0]);fin.innerHTML=`<p class="rang">${r[1]}</p><p>${ok} bonne${ok>1?'s':''} réponse${ok>1?'s':''} sur ${n}. ${r[2]}</p>${again}`}
+ else if(Z.mythe)fin.innerHTML=`<p>${ok} idées reçues démêlées sur ${n}.</p>${again}`;
+ else{const i=ERES.findIndex(e=>e.id===id),nx=ERES[i+1];fin.innerHTML=`<p><b>${ok} / ${n}</b> ${ok===n?'Sans faute !':'Relisez l\'étape si besoin.'}</p>${again}${nx?`<a class="btn" href="#${nx.id}" style="text-decoration:none">Étape suivante : ${nx.t}</a>`:`<a class="btn" href="#grand-quiz" style="text-decoration:none">Passer au grand quiz</a>`}`}
+ progres();axe()}
+document.addEventListener('click',ev=>{
+ const rs=ev.target.closest('[data-reset]');if(rs){const id=rs.dataset.reset;monter(id);(document.getElementById(id==='mythes'?'mythes':id==='final'?'grand-quiz':'zq-'+id)).scrollIntoView({block:'start'});return}
+ const t=ev.target.closest('button[data-qz]');if(!t)return;
+ const id=t.dataset.qz,i=+t.dataset.i,j=+t.dataset.j,Z=QZ[id],q=Z.qs[i];if(Z.rep[i]!=null)return;Z.rep[i]=j;
+ const box=t.closest('.q');box.querySelectorAll('button').forEach((x,n)=>{x.disabled=true;if(n===q.r)x.classList.add('ok');else if(n===j)x.classList.add('ko')});
+ const bon=j===q.r;box.classList.add(bon?'bon':'faux');
+ box.querySelector('.expl').innerHTML=`<b>${bon?'Bonne réponse.':'Pas tout à fait.'}</b> ${q.e}${q.l&&(Z.final||Z.mythe)?` <a href="#${q.l}">Relire l'étape</a>`:''}`;
+ fini(id)});
+function progres(){const st=lire(),n=ERES.filter(e=>st[e.id]!=null).length,tot=ERES.length;
+ const f=st.final!=null?` · grand quiz : ${st.final} / 10`:'';
+ document.getElementById('progres-txt').textContent=n||st.final!=null||st.mythes!=null?`Quiz d'étape faits : ${n} / ${tot}${f}`:`Votre progression : aucun quiz fait pour l'instant.`;
+ document.getElementById('progres-jauge').style.width=`${Math.round(n/tot*100)}%`}
+ERES.forEach(e=>monter(e.id));monter('mythes');monter('final');progres();axe();
+
+/* ===== Filtres ===== */
+const evs=[...document.querySelectorAll('.ev')],btns=[...document.querySelectorAll('.filtres button')],cpt=document.getElementById('compte');
+const filtre=f=>{let n=0;evs.forEach(e=>{const ok=f==='tout'||e.dataset.f===f||(f==='heb'&&e.dataset.heb==='1');e.classList.toggle('cache',!ok);if(ok)n++});
+ btns.forEach(x=>x.setAttribute('aria-pressed',x.dataset.f===f));cpt.textContent=f==='tout'?`${evs.length} faits.`:`${n} fait${n>1?'s':''} affiché${n>1?'s':''} sur ${evs.length}.`;
+ try{localStorage.setItem('hebert-filtre',f)}catch(e){}};
+btns.forEach(x=>x.addEventListener('click',()=>filtre(x.dataset.f)));
+let f0='tout';try{f0=localStorage.getItem('hebert-filtre')||'tout'}catch(e){}
+filtre(btns.some(x=>x.dataset.f===f0)?f0:'tout');
+
+/* ===== Personnes ===== */
+const P=[
+ {n:'Georges Hébert',v:'27 avril 1875, Paris · 2 août 1957, Tourgéville',t:`Officier de marine sorti de l'École navale, témoin de la destruction de Saint-Pierre en 1902, chef de l'entraînement des fusiliers marins à Lorient, directeur du Collège d'athlètes de Reims, blessé en 1914, fondateur de la Palestra, auteur de la méthode naturelle et de sa revue, L'Éducation physique, qu'il dirige jusqu'à sa mort.`,f:'sur'},
+ {n:'Yvonne Hébert, née Moreau',v:'date de naissance inconnue · morte en 1975',t:`Ancienne élève du physiologiste Georges Demenÿ, monitrice en chef à Reims dès 1913, puis à la tête de la Palestra. Elle épouse Hébert au début des années 1920 et tape ses manuscrits. Elle signe ses articles « la monitrice ».`,f:'prob'},
+ {n:'Marthe Oulié',v:'24 décembre 1901, Paris · 14 juillet 1941, Vence',t:`Bachelière à 16 ans, docteure ès lettres, diplômée de l'École du Louvre, archéologue (fouilles en Crète) et écrivaine voyageuse primée. Élève de la Palestra au début des années 1920. Elle navigue en mer Égée avec Hermine de Saussure, et en tire un livre avec elle.`,f:'sur'},
+ {n:'Hermine « Miette » de Saussure',v:'27 août 1901, Cologny (Suisse) · 26 février 1984, Clamart',t:`Fille d'officier de marine, capitaine du voilier de la croisière en mer Égée. Elle a appris la voile à son amie Ella Maillart. Elle épouse en 1930 l'archéologue Henri Seyrig ; elle est la mère du compositeur Francis Seyrig et de l'actrice Delphine Seyrig.`,f:'sur'}
+];
+document.getElementById('perso').innerHTML=P.map(p=>`<article><h3>${p.n}</h3><p class="vie">${p.v}</p><p>${b(p.f)}${p.t}</p></article>`).join('');
+const PT=[
+ ['Le procureur Lubin','Procureur de la République à Fort-de-France. Volontaire pour aller à Saint-Pierre sur le Rubis avec Hébert, le 8 mai 1902.','sur'],
+ ['Le lieutenant Tissier','Lieutenant d\'infanterie coloniale, avec 25 hommes sur le Rubis. Écrit aussi « Tessier ».','sur'],
+ ['Le gouverneur Mouttet','Gouverneur de la Martinique, venu s\'installer à Saint-Pierre avec sa femme le 7 mai 1902 ; mort dans l\'éruption.','sur'],
+ ['L\'amie du carnaval','Jamais nommée. Elle refuse de quitter Saint-Pierre le 7 mai ; Hébert rapporte sa phrase.','sur'],
+ ['Les charbonnières de Fort-de-France','Femmes qui chargeaient les navires en charbon. Leurs noms ne sont pas connus.','sur'],
+ ['Le capitaine de frégate Goujon','Commandant de l\'École des fusiliers, soutien d\'Hébert dès 1905.','sur'],
+ ['M. Petitjean','Fonctionnaire du ministère de la Marine, « ange gardien de la doctrine » selon Hébert.','sur'],
+ ['Th. Vienne','Directeur de la revue L\'Éducation physique, venu voir Lorient au printemps 1907.','sur'],
+ ['Le Dr F. M. Grangée','Médecin, témoin de la santé des pupilles en février 1913.','sur'],
+ ['Le marquis Melchior de Polignac','Mécène du Collège d\'athlètes de Reims (1913).','sur'],
+ ['Georges Demenÿ','Physiologiste, au Collège de Reims en 1914 ; maître d\'Yvonne Moreau.','sur'],
+ ['Le général Gouraud','Commandant de la IVe Armée, qui appelle et défend Hébert (1916-1918).','sur'],
+ ['Le Dr Paul Carton','Médecin naturiste, applique la méthode aux enfants de Brévannes.','sur'],
+ ['Jacques Copeau','Homme de théâtre, fait pratiquer la méthode à ses comédiens.','prob'],
+ ['Pierre de Coubertin','Rénovateur des Jeux olympiques ; rupture avec Hébert vers 1924-1925.','prob'],
+ ['Ella Maillart','Navigatrice et voyageuse suisse, de la croisière de Marthe et Hermine.','prob'],
+ ['Marcel Beugnier','Officier belge, hébertiste en captivité, coauteur de Santé, joie de vivre (1945).','sur'],
+ ['David Belle','Pionnier du parkour, qui cite Hébert parmi ses sources.','prob']
+];
+document.getElementById('petits').innerHTML=PT.map(([n,t,f])=>`<p>${b(f)}<b>${n}</b> : ${t}</p>`).join('');
+
+/* ===== Lexique ===== */
+const LX=[
+ ['Méthode naturelle','La méthode d\'Hébert : s\'entraîner dehors, aux gestes utiles de la vie (marcher, courir, sauter, grimper, porter, nager, se défendre…), chacun à son rythme, en groupe.'],
+ ['Hébertisme','Le mot qui désigne la méthode d\'Hébert dans le langage courant. Forgé par d\'autres que lui, sans doute vers 1913.'],
+ ['Gabier','Marin chargé de la mâture et des voiles. Il grimpe, se suspend, tient l\'équilibre en hauteur.'],
+ ['Fusiliers marins','Marins formés au combat à terre. Leur école, à Lorient, fut le premier terrain d\'essai d\'Hébert.'],
+ ['Mousses et pupilles','Mousses : jeunes garçons de 14 à 17 ans formés pour la Marine. Pupilles : orphelins de marins, de 7 à 14 ans environ.'],
+ ['Nuée ardente','Nuage de gaz brûlants, de cendres et de roches qui dévale la pente d\'un volcan à grande vitesse.'],
+ ['Quadrupédie','Se déplacer à quatre pattes, sur les mains et les pieds. Un des dix groupes d\'exercices de la méthode.'],
+ ['Travail en vagues','Le groupe avance par vagues successives : tout le monde travaille, personne n\'attend son tour.'],
+ ['Palestra, palestre','Mot grec : le lieu où l\'on s\'exerce. La Palestra de Deauville, le collège féminin et enfantin d\'Hébert ; les palestres, ses camps pour jeunes filles.'],
+ ['Joinville','L\'École militaire de gymnastique de Joinville, longtemps fidèle à la gymnastique suédoise, rivale d\'Hébert.'],
+ ['Gymnastique suédoise','Mouvements faits sur place, d\'après des schémas fixes. Hébert lui oppose des gestes naturels et complets.'],
+ ['Mille marin','Environ 1 852 mètres. 1 700 milles, c\'est plus de 3 000 km.']
+];
+document.getElementById('lexique').innerHTML=LX.map(([m,d])=>`<div><dt>${m}</dt><dd>${d}</dd></div>`).join('');
+
+/* ===== Questions ouvertes ===== */
+const QO=[
+ ['Quand commence-t-il à Lorient ?','1er janvier 1905 (HD) ; « en 1904 » (Hébert, CV) ; 1906 (WP fr).','Entre la fin de 1904 et le début de 1905. 1906 est sans doute trop tard.'],
+ ['Combien d\'hommes à Lorient ?','1 200 (HD), 700 (Le Matin, 1909), 600 à 800 (MN), environ 1 000 (WP en).','Plusieurs centaines à la fois, renouvelés par moitié tous les six mois.'],
+ ['Le président à Caen ?','Démonstration en 1911 (HD, carte postale) ou 1912 (SJV) ; félicitations du président selon HD seul.','La démonstration est sûre ; les félicitations sont la version du camp Hébert.'],
+ ['D\'où vient le nom « méthode naturelle » ?','1909 (VE), 1910 (SJV), entre 1910 et mars 1913 (HD) ; livre en 1912.','L\'expression naît entre 1909 et 1912.'],
+ ['Qui a inventé le mot « hébertisme » ?','« Un journaliste » en 1913 (VE), Georges Rozet (sportnat.be) ; aucun article retrouvé. Le nom commun est daté de 1941 par le Wiktionnaire.','On ne sait pas. Piste : la presse de 1913 sur Gallica.'],
+ ['« Être fort pour être utile » : depuis quand ?','Attribuée à Hébert partout ; imprimée en page de titre du tome I (éd. 1974) ; aucune date d\'origine.','La devise est bien la sienne ; sa date reste à trouver.'],
+ ['Combien de médecins à Reims ?','300 le 13 octobre 1913 (planche du livre d\'Hébert) ; 250 en décembre (VE).','Plusieurs centaines, à l\'automne 1913.'],
+ ['Quand a-t-il été blessé ?','19 octobre 1914 (HD, citation officielle) ; novembre 1914 (WP en).','Le 19 octobre 1914, au combat de Beerst.'],
+ ['Quand naît la Palestra ?','1918 (VE, WP en) ; après la démobilisation, donc 1919 (HD).','Entre 1918 et 1919 ; les monitrices travaillaient avec lui dès 1915.'],
+ ['Quand épouse-t-il Yvonne ?','1921 (VE), 1923 ou 1924, 1924 (WP en).','Au début des années 1920.'],
+ ['La croisière de Marthe et Hermine','1925 selon WP fr, mais conférence publiée le 15 mars 1925. Bateau : « Bonita » (texte de WP) ou « Perlette » (titre du livre).','Sans doute en 1924. Le livre tranchera le nom du bateau.'],
+ ['L\'Alcyon','1925 (CFEN), 1929 (VE, WP en), 1930 (WP fr).','Entre 1925 et 1930.'],
+ ['Son navire en 1902','Le Suchet (son propre récit, WP en) ; le D\'Estrées (WP fr).','Le Suchet, d\'après lui.'],
+ ['Erreurs fréquentes','Hébert « premier à débarquer » à Saint-Pierre (VE) ; Reims en 1919 (WP fr) ; blessure en novembre 1914 (WP en).','Ces affirmations sont contredites par les documents.']
+];
+document.querySelector('#touvertes tbody').innerHTML=QO.map(r=>`<tr>${r.map(c=>`<td>${c}</td>`).join('')}</tr>`).join('');
+
+/* ===== Sources ===== */
+const S=[
+ ['GHC','Témoignage de Georges Hébert, officier du Suchet. Publié en 1953 (Mercure de France, février 1953 ; L\'Éducation physique), repris dans la revue Généalogie et Histoire de la Caraïbe, n° 148, mai 2002, p. 3513-3517, transmis par son fils Régis Hébert.','Le récit heure par heure du 7 et du 8 mai 1902 ; une note de la rédaction sur la mission du 10 mai.','Revue Généalogie et Histoire de la Caraïbe (GHC), n° 148'],
+ ['CV','G. Hébert, La Culture virile et les devoirs physiques de l\'officier combattant, avant-propos daté « Lorient, janvier 1913 ».','Hébert à la première personne : le rêve de corsaires, la déception de l\'École navale, Cuba, Saint-Pierre, « recréer des hommes », l\'écriteau.','Vuibert, 5e édition, 1946 (texte déclaré inchangé)'],
+ ['MN','G. Hébert, L\'Éducation physique ou l\'entraînement complet par la méthode naturelle, exposé de 1912.','La thèse de 1912, les groupes d\'exercices, la séance torse nu, les effectifs de Lorient.','Vuibert, 12e édition'],
+ ['HD','Même volume, appendice VI : « La naissance et le développement d\'une doctrine », historique publié par L\'Éducation physique en janvier 1930, d\'après les documents fournis par Hébert.','La colonne vertébrale de 1895 à 1922 : gabiers, charbonnières, Lorient année par année, Joinville, Caen, le congrès, Reims, la guerre, la Palestra. C\'est la version du camp Hébert.','Vuibert, 12e édition, p. 175 à 197'],
+ ['PR','Même volume, appendice III : extraits de presse (L\'Éducation physique 1907-1908, Le Matin 21 mai 1909, L\'Éclair 21 août 1909, Le Journal 9 mars 1913, Le Cri de Paris 23 mars 1913…).','Lorient vu de l\'extérieur, le Dr Grangée et les pupilles, l\'écho du congrès. Une presse choisie par Hébert.','Vuibert, 12e édition ; journaux d\'origine sur Gallica (BnF)'],
+ ['T1','G. Hébert, L\'Éducation physique, virile et morale par la méthode naturelle, tome I, Doctrine et enseignements pratiques.','La doctrine définitive, les dix groupes d\'exercices, la définition de la méthode, la phrase sur « l\'instinct et le besoin », la devise en page de titre.','Vuibert, 7e édition, 1974 (texte de 1936 selon VE)'],
+ ['SPORT','G. Hébert, Le Sport contre l\'éducation physique.','L\'avant-propos qui nuance le titre ; les dangers moraux de la compétition.','Vuibert, 1925 ; réimpression Revue EP.S, 1993'],
+ ['SJV','M. Beugnier, V. Cotton, G. Wart, Santé, joie de vivre par la méthode naturelle de Georges Hébert et les jeux.','Une chronologie de 1895 à 1940, les principes de la méthode, l\'hébertisme en Belgique et dans les camps de prisonniers.','Labor, Bruxelles, vers 1945'],
+ ['VE','« Histoire de l\'hébertisme et de la vie de Georges Hébert », chronologie de travail.','Le seul fil continu de 1875 à aujourd\'hui, et la seule source pour plusieurs faits après 1930. Quelques erreurs repérées.','Document non publié'],
+ ['WP','Wikipédia, articles « Georges Hébert » (en français et en anglais), « Marthe Oulié », « Hermine de Saussure », lus le 18 décembre 2026.','Grades et dates, fin de vie, dates de Marthe et d\'Hermine. Utile, avec des erreurs repérées (Reims en 1919, blessure en novembre 1914).','fr.wikipedia.org ; en.wikipedia.org'],
+ ['CH','Herstory Project (« Port de Fort-de-France ») ; Manioc, bibliothèque numérique Caraïbe (notice 10046) ; carte postale de Caen (Geneanet) ; sportnat.be ; methodenaturelle.de ; Wiktionnaire.','Les charbonnières, la date de Caen, les pistes sur le mot « hébertisme ».','Sites en ligne'],
+ ['CFEN','Notes de recherche du CFEN sur Hébert, la Palestra, Marthe Oulié et Hermine de Saussure.','Plusieurs faits des années 1920-1930, dont la conférence de mars 1925. Leurs sources d\'origine restent à publier.','Non publié']
+];
+document.getElementById('lsources').innerHTML=S.map(([c,t,a,o])=>`<article><span class="code">${c}</span><div><p><b>${t}</b></p><p>${a}</p><p class="ou">${o}</p></div></article>`).join('');
+const CR=[
+ 'Pupilles au Vélodrome d\'Hiver, 15 mars 1913 : Agence Rol, BnF-Gallica (btv1b6924350k), via Wikimedia Commons. Domaine public.',
+ 'Le Borda à Brest, 1911 : Agence Rol, BnF-Gallica (btv1b53111536z), via Wikimedia Commons. Domaine public.',
+ 'Gabiers sur les vergues de l\'Iphigénie, 1899 : L.-G. Viaux, Service historique de la Défense, via Wikimedia Commons. Domaine public.',
+ 'Charbonnières de la Compagnie transatlantique, Fort-de-France : Manioc, notice 10046 (SCD Nantes). Domaine public.',
+ 'Souvenir de la 37e fête fédérale, École des mousses de Brest : Archives de Brest, 3Fi013-002, via Wikimedia Commons. Licence CC BY-SA 4.0.',
+ 'Images peintes : série Le Carnet de Marthe (CFEN). Ce sont des interprétations, pas des documents.'
+];
+document.getElementById('credits').innerHTML=CR.map(c=>`<li>${c}</li>`).join('');
+
+/* ===== La série, en encart ===== */
+const SE=[
+ {n:1,t:'Le dernier bateau',per:'7 et 8 mai 1902',img:'img/e1_hebert_quai.jpg',alt:'Image peinte : un jeune officier en blanc, de dos sur un quai, face à une ville au pied d\'un volcan qui fume',txt:`La dernière journée à Saint-Pierre, puis le retour sur le Rubis dans la ville en feu. Deux vidéos : « Le dernier bateau » et « La ville en feu ».`,l:'saint-pierre'},
+ {n:2,t:'Le gymnase sans murs',per:'1893 à 1913',img:'img/e2_E2A-02.jpg',alt:'Image peinte : deux jeunes femmes sur un voilier au crépuscule, l\'une au mât, l\'autre avec un carnet près d\'une lanterne',txt:`Du rêve de corsaires au Vélodrome d'Hiver, en passant par Lorient. Deux vidéos : « Il rêvait de corsaires » et « Torse nu à Lorient ».`,l:'lorient'}
+];
+document.getElementById('lserie').innerHTML=SE.map(e=>`<article><img src="${e.img}" alt="${e.alt}" width="110" height="196"><div><p class="num">Épisode ${e.n} · ${e.per}</p><h3>${e.t}</h3><p>${e.txt}</p><p><a href="#${e.l}">Lire l'étape correspondante</a></p></div></article>`).join('')+`<article style="grid-template-columns:minmax(0,1fr)"><div><p class="num">Épisodes 3 à 8</p><h3>En préparation</h3><p>Reims, la guerre et le bras gauche, la Palestra, la croisière en mer Égée, le combat contre le sport-spectacle, Vichy.</p></div></article>`;
+
+/* export en texte */
+addEventListener('claude:export',e=>e.detail.setRows('#eres',ERES.flatMap(r=>r.ev.map(v=>({'Étape':r.t,'Date':v.d,'Fait':v.t,'Certitude':B[v.f]+(v.heb?' · Hébert raconte':''),'Récit':v.txt,'Citations':(v.cit||[]).map(c=>'« '+c[0]+' » ('+c[1]+')').join(' / '),'Nuances':(v.nu||[]).map(n=>B[n[0]]+' : '+n[1]).join(' / '),'Sources':v.src})))));
+}
+</script>
+</body>
+</html>
